@@ -143,7 +143,6 @@
 166023,ARR,Arriva,bus,Stopbus ipv trein
 166024,ARR,Arriva,bus,Stopbus ipv trein
 166025,ARR,Arriva,bus,Stopbus ipv trein
-166026,ARR,Arriva,bus,Stopbus ipv trein
 166027,ARR,Arriva,bus,Stopbus ipv trein
 166028,ARR,Arriva,bus,Stopbus ipv trein
 166029,ARR,Arriva,bus,Stopbus ipv trein
@@ -258,9 +257,9 @@
 166617,ARR,Arriva,bus,659
 166618,ARR,Arriva,bus,805
 166619,ARR,Arriva,bus,805
-166768,ARR,Arriva,bus,10
-166772,ARR,Arriva,bus,10
-166773,ARR,Arriva,bus,10
+166895,ARR,Arriva,bus,10
+166896,ARR,Arriva,bus,10
+166897,ARR,Arriva,bus,10
 166054,BN,Blauwnet,trein,RE20
 166055,BN,Blauwnet,trein,RS20
 166056,BN,Blauwnet,trein,RS21
@@ -552,7 +551,6 @@
 146938,CXX,Connexxion,bus,10
 146939,CXX,Connexxion,bus,14
 146941,CXX,Connexxion,bus,30
-146944,CXX,Connexxion,bus,33
 146945,CXX,Connexxion,bus,34
 146946,CXX,Connexxion,bus,N50
 146947,CXX,Connexxion,bus,N60
@@ -603,10 +601,8 @@
 146993,CXX,Connexxion,bus,617
 147019,CXX,Connexxion,bus,2
 147020,CXX,Connexxion,bus,3
-147021,CXX,Connexxion,bus,4
 147022,CXX,Connexxion,bus,7
 147023,CXX,Connexxion,bus,8
-147024,CXX,Connexxion,bus,9
 147025,CXX,Connexxion,bus,12
 147026,CXX,Connexxion,bus,14
 147027,CXX,Connexxion,bus,15
@@ -1014,7 +1010,7 @@
 166064,IFF:EUROBAHN,Eurobahn,bus,Stopbus ipv trein
 166065,IFF:EUROBAHN,Eurobahn,trein,RE13
 166066,IFF:EUROBAHN,Eurobahn,trein,RB61
-166067,IFF:EU_SLEEPER,Eu Sleeper,trein,European Sleeper
+166067,IFF:EU_SLEEPER,European Sleeper,trein,European Sleeper
 166068,IFF:GV,GoVolta,trein,GoVolta
 166069,IFF:GV,GoVolta,trein,GoVolta
 166070,IFF:GV,GoVolta,trein,GoVolta
@@ -1075,14 +1071,13 @@
 164040,NL:MLN:Operator:9f1641fb-e08a-41b9-bdaa-204918901704,Miljoenenlijn,trein,MS2
 161034,NL:OVCN:Operator:21a33b6a-7389-4c5d-99ea-904f7551694a,Electrische Museumtramlijn Amsterdam,tram,20
 164039,NL:REGEGO:Operator:17d35bbf-8d0b-4af2-aa33-4bacbad7cf33,Regego Vervoer,bus,N50
-161717,NL:RVO:Operator:a62d2c9b-c206-42e0-9e1d-9a20dbb9301f,RVO Busvervoer,bus,N45
+166900,NL:REGEGO:Operator:17d35bbf-8d0b-4af2-aa33-4bacbad7cf33,Regego Vervoer,bus,N51
 164037,NL:ZTM:Branding:7152632d-eda5-41c1-b7d7-7db3dc447824,De Opstap,bus,272
 166072,NS,NS,bus,Stopbus ipv trein
 166073,NS,NS,bus,Stopbus ipv trein
 166074,NS,NS,bus,Snelbus ipv trein
 166075,NS,NS,bus,Snelbus ipv trein
 166076,NS,NS,bus,Snelbus ipv trein
-166077,NS,NS,bus,Snelbus ipv trein
 166078,NS,NS,bus,Snelbus ipv trein
 166079,NS,NS,bus,Snelbus ipv trein
 166080,NS,NS,bus,Snelbus ipv trein
@@ -1115,7 +1110,6 @@
 166112,NS,NS,bus,Stopbus ipv trein
 166113,NS,NS,bus,Stopbus ipv trein
 166114,NS,NS,bus,Stopbus ipv trein
-166115,NS,NS,bus,Stopbus ipv trein
 166116,NS,NS,bus,Stopbus ipv trein
 166117,NS,NS,bus,Stopbus ipv trein
 166119,NS,NS,bus,Stopbus ipv trein
@@ -1173,7 +1167,6 @@
 166171,NS,NS,trein,Intercity
 166172,NS,NS,trein,Intercity
 166173,NS,NS,trein,Intercity
-166174,NS,NS,trein,Intercity
 166175,NS,NS,trein,Intercity
 166176,NS,NS,trein,Intercity
 166177,NS,NS,trein,Intercity
@@ -1219,7 +1212,6 @@
 166217,NS,NS,trein,IC8
 166218,NS,NS,trein,IC9
 166219,NS,NS,trein,Intercity
-166220,NS,NS,trein,Intercity
 166221,NS,NS,trein,Intercity
 166222,NS,NS,trein,Intercity
 166223,NS,NS,trein,Intercity direct
@@ -1335,7 +1327,6 @@
 166333,NSI,NS International,trein,Eurostar
 166334,NSI,NS International,trein,Intercity direct
 166335,NSI,NS International,trein,ICE
-166336,NSI,NS International,trein,ICE
 166337,NSI,NS International,trein,ICE
 166338,NSI,NS International,trein,ICE
 166339,NSI,NS International,trein,ICE
@@ -2582,7 +2573,6 @@
 166811,RRREIS,RRReis,bus,268
 166812,RRREIS,RRReis,bus,268
 166813,RRREIS,RRReis,bus,237
-166814,RRREIS,RRReis,bus,1
 166815,RRREIS,RRReis,bus,262
 166816,RRREIS,RRReis,bus,262
 166817,RRREIS,RRReis,bus,266
@@ -2660,6 +2650,7 @@
 166889,RRREIS,RRReis,bus,806
 166890,RRREIS,RRReis,bus,198
 166891,RRREIS,RRReis,bus,199
+166898,RRREIS,RRReis,bus,1
 134174,TESO,TESO,veerboot,TESO
 147000,TRANSDEV,Transdev,bus,1
 147001,TRANSDEV,Transdev,bus,2
