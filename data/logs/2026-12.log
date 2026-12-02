@@ -225,3 +225,23 @@
 2026-12-02 05:09:21 [INFO] OV OK in 5 s: live: 15858 ritten, 2355 uitgevallen; meldingen: 638 actief, 0 nieuw
 2026-12-02 05:13:59 [INFO] NS OK in 278 s: storingen/werkzaamheden: 10 actief, 2 nieuw; drukte: 176 van 176 rijdende treinen, 241 stations, 15 keer drukte hoog
 2026-12-02 05:14:07 [INFO] Energie OK in 9 s: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 205, grensstromen 208, day-ahead 288 tijdstippen; TenneT: balance delta: 398 metingen in 6 kwartieren; Historie compleet
+2026-12-02 05:30:56 [INFO] EnergyZero OK in 4 s: 196 uurprijzen bijgewerkt; gas: 5 gasdagen
+2026-12-02 05:30:57 [WARN] Poging 1 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties?page=0&size=100): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
+2026-12-02 05:31:02 [WARN] Poging 2 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties?page=0&size=100): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 15 s.
+2026-12-02 05:31:18 [WARN] Poging 3 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties?page=0&size=100): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 45 s.
+2026-12-02 05:32:03 [WARN] TenderNed JSON-endpoint faalde (Response status code does not indicate success: 503 (Service Unavailable).); terugval op de Atom-feed.
+2026-12-02 05:32:03 [WARN] Poging 1 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/rss/laatste-publicatie.rss): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
+2026-12-02 05:32:09 [WARN] Poging 2 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/rss/laatste-publicatie.rss): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 15 s.
+2026-12-02 05:32:24 [WARN] Poging 3 mislukt (https://www.tenderned.nl/papi/tenderned-rs-tns/rss/laatste-publicatie.rss): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 45 s.
+2026-12-02 05:33:09 [ERROR] TenderNed MISLUKT: Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-02 05:37:22 [INFO] RDW OK in 253 s: 20857 personenauto-registraties sinds 2026-11-22 verwerkt
+2026-12-02 05:37:43 [INFO] Laadpunten OK in 21 s: 76266 locaties, 194322 laadpunten (52493 aan het laden); bestand van 2026-12-02T05:37:26Z
+2026-12-02 05:37:48 [INFO] Netcongestie OK in 5 s: Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd
+2026-12-02 05:38:04 [INFO] KvkOpenData OK in 16 s: 1938616 bv's/nv's verwerkt, waarvan 77764 met status faillissement
+2026-12-02 05:38:04 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-02 05:39:32 [INFO] Deelmobiliteit OK in 88 s: 45 van 52 systemen, 27618 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-02 05:40:08 [INFO] Verstoringen OK in 36 s: weg: 1030 actieve meldingen, 117 nieuw; spoor: 2026-11 nog niet gepubliceerd
+2026-12-02 05:40:12 [INFO] OV OK in 4 s: live: 17687 ritten, 2396 uitgevallen; meldingen: 638 actief, 0 nieuw
+2026-12-02 05:46:53 [INFO] NS OK in 401 s: storingen/werkzaamheden: 10 actief, 0 nieuw; drukte: 250 van 250 rijdende treinen, 245 stations, 28 keer drukte hoog
+2026-12-02 05:47:00 [INFO] Energie OK in 7 s: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 210, grensstromen 208, day-ahead 288 tijdstippen; TenneT: balance delta: 238 metingen in 4 kwartieren; Historie compleet
+2026-12-02 05:47:00 [INFO] NzaWachttijden OK in 0 s: laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09
