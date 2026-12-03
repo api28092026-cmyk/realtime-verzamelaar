@@ -5,23 +5,17 @@
     "status": "ok",
     "tijd": "2026-12-03T05:30:55Z"
   },
-  "RDW": {
-    "melding": "23125 personenauto-registraties sinds 2026-11-23 verwerkt",
-    "seconden": 151,
-    "status": "ok",
-    "tijd": "2026-12-03T05:30:55Z"
-  },
-  "Laadpunten": {
-    "seconden": 25,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "76531 locaties, 194949 laadpunten (47564 aan het laden); bestand van 2026-12-03T12:05:42Z",
-    "status": "ok"
-  },
   "OV": {
+    "status": "ok",
+    "melding": "live: 16749 ritten, 1975 uitgevallen; meldingen: 651 actief, 6 nieuw",
     "seconden": 5,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "live: 17126 ritten, 2028 uitgevallen; meldingen: 653 actief, 12 nieuw",
-    "status": "ok"
+    "tijd": "2026-12-03T13:05:46Z"
+  },
+  "Energie": {
+    "status": "ok",
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 237, grensstromen 242, day-ahead 384 tijdstippen; TenneT: balance delta: 372 metingen in 6 kwartieren; Historie compleet",
+    "seconden": 8,
+    "tijd": "2026-12-03T13:05:46Z"
   },
   "EnergyZero": {
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
@@ -35,29 +29,23 @@
     "status": "ok",
     "tijd": "2026-12-03T05:30:55Z"
   },
-  "Parkeren": {
-    "seconden": 0,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok"
-  },
-  "NzaWachttijden": {
-    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
-    "seconden": 0,
+  "Verstoringen": {
     "status": "ok",
-    "tijd": "2026-12-03T05:30:55Z"
+    "melding": "weg: 1113 actieve meldingen, 204 nieuw; spoor: 2026-11 nog niet gepubliceerd",
+    "seconden": 46,
+    "tijd": "2026-12-03T13:05:46Z"
+  },
+  "Parkeren": {
+    "status": "ok",
+    "melding": "tarieven vandaag al bijgewerkt",
+    "seconden": 0,
+    "tijd": "2026-12-03T13:05:46Z"
   },
   "Deelmobiliteit": {
-    "seconden": 100,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "45 van 52 systemen, 13604 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok"
-  },
-  "Energie": {
-    "seconden": 12,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 237, grensstromen 237, day-ahead 288 tijdstippen; TenneT: balance delta: 377 metingen in 6 kwartieren; Historie compleet",
-    "status": "ok"
+    "status": "ok",
+    "melding": "45 van 52 systemen, 16725 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 79,
+    "tijd": "2026-12-03T13:05:46Z"
   },
   "KvkOpenData": {
     "melding": "1939289 bv's/nv's verwerkt, waarvan 77763 met status faillissement",
@@ -65,16 +53,28 @@
     "status": "ok",
     "tijd": "2026-12-03T05:30:55Z"
   },
-  "Verstoringen": {
-    "seconden": 42,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "weg: 1122 actieve meldingen, 216 nieuw; spoor: 2026-11 nog niet gepubliceerd",
-    "status": "ok"
+  "NzaWachttijden": {
+    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
+    "seconden": 0,
+    "status": "ok",
+    "tijd": "2026-12-03T05:30:55Z"
+  },
+  "RDW": {
+    "melding": "23125 personenauto-registraties sinds 2026-11-23 verwerkt",
+    "seconden": 151,
+    "status": "ok",
+    "tijd": "2026-12-03T05:30:55Z"
   },
   "NS": {
-    "seconden": 505,
-    "tijd": "2026-12-03T12:05:38Z",
-    "melding": "storingen/werkzaamheden: 8 actief, 0 nieuw; drukte: 303 van 303 rijdende treinen, 242 stations, 19 keer drukte hoog",
-    "status": "ok"
+    "status": "ok",
+    "melding": "storingen/werkzaamheden: 9 actief, 1 nieuw; drukte: 305 van 305 rijdende treinen, 242 stations, 50 keer drukte hoog",
+    "seconden": 489,
+    "tijd": "2026-12-03T13:05:46Z"
+  },
+  "Laadpunten": {
+    "status": "ok",
+    "melding": "76562 locaties, 195015 laadpunten (46183 aan het laden); bestand van 2026-12-03T13:05:49Z",
+    "seconden": 28,
+    "tijd": "2026-12-03T13:05:46Z"
   }
 }
