@@ -487,3 +487,7 @@ tijd_utc,bron,status,items,rijen,duur_s,fout
 2026-12-05T10:05:24Z,npr,ok,268,133,17.8,
 2026-12-05T10:05:24Z,amsterdam,ok,68,26,1.2,
 2026-12-05T10:05:24Z,vrachtwagen,ok,8,2,0.6,
+2026-12-05T10:10:29Z,laadpunten,ok,198075,2292,6.4,
+2026-12-05T10:10:29Z,npr,ok,268,134,15.7,
+2026-12-05T10:10:29Z,amsterdam,fout,0,0,46.1,URLError: <urlopen error timed out>
+2026-12-05T10:10:29Z,vrachtwagen,ok,8,5,1.0,
