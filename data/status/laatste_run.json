@@ -1,8 +1,14 @@
 ﻿{
-  "Verstoringen": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "weg: 775 actieve meldingen, 17 nieuw; spoor: niets nieuws",
-    "seconden": 52,
+  "Parkeren": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt",
+    "status": "ok"
+  },
+  "NS": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 26,
+    "melding": "storingen/werkzaamheden: 14 actief, 0 nieuw; drukte: 11 van 11 rijdende treinen, 28 stations, 0 keer drukte hoog",
     "status": "ok"
   },
   "EnergyZero": {
@@ -17,22 +23,16 @@
     "tijd": "2026-12-05T05:30:51Z",
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd"
   },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "45 van 52 systemen, 13668 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 132,
-    "status": "ok"
-  },
-  "Energie": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 188, grensstromen 193, day-ahead 288 tijdstippen; TenneT: balance delta: 366 metingen in 6 kwartieren; Historie compleet",
-    "seconden": 8,
-    "status": "ok"
-  },
   "OV": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "live: 7549 ritten, 1070 uitgevallen; meldingen: 578 actief, 0 nieuw",
+    "tijd": "2026-12-06T02:05:33Z",
     "seconden": 6,
+    "melding": "live: 7972 ritten, 1074 uitgevallen; meldingen: 576 actief, 0 nieuw",
+    "status": "ok"
+  },
+  "Deelmobiliteit": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 106,
+    "melding": "45 van 52 systemen, 13706 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
     "status": "ok"
   },
   "TenderNed": {
@@ -41,10 +41,22 @@
     "tijd": "2026-12-05T05:30:51Z",
     "melding": "24 nieuwe publicaties"
   },
-  "Parkeren": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "tarieven vandaag al bijgewerkt",
+  "NzaWachttijden": {
     "seconden": 0,
+    "status": "ok",
+    "tijd": "2026-12-05T05:30:51Z",
+    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09"
+  },
+  "Laadpunten": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 43,
+    "melding": "77099 locaties, 196075 laadpunten (48310 aan het laden); bestand van 2026-12-06T02:05:39Z",
+    "status": "ok"
+  },
+  "Verstoringen": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 83,
+    "melding": "weg: 769 actieve meldingen, 11 nieuw; spoor: niets nieuws",
     "status": "ok"
   },
   "KvkOpenData": {
@@ -53,28 +65,16 @@
     "tijd": "2026-12-05T05:30:51Z",
     "melding": "1940248 bv's/nv's verwerkt, waarvan 77833 met status faillissement"
   },
-  "NzaWachttijden": {
-    "seconden": 0,
-    "status": "ok",
-    "tijd": "2026-12-05T05:30:51Z",
-    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09"
-  },
   "RDW": {
     "seconden": 162,
     "status": "ok",
     "tijd": "2026-12-05T05:30:51Z",
     "melding": "23685 personenauto-registraties sinds 2026-11-25 verwerkt"
   },
-  "Laadpunten": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "77099 locaties, 196075 laadpunten (48124 aan het laden); bestand van 2026-12-06T01:05:48Z",
-    "seconden": 29,
-    "status": "ok"
-  },
-  "NS": {
-    "tijd": "2026-12-06T01:05:43Z",
-    "melding": "storingen/werkzaamheden: 15 actief, 0 nieuw; drukte: 23 van 23 rijdende treinen, 36 stations, 0 keer drukte hoog",
-    "seconden": 48,
+  "Energie": {
+    "tijd": "2026-12-06T02:05:33Z",
+    "seconden": 8,
+    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 188, grensstromen 198, day-ahead 288 tijdstippen; TenneT: balance delta: 373 metingen in 6 kwartieren; Historie compleet",
     "status": "ok"
   }
 }
