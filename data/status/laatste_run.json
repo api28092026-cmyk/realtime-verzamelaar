@@ -1,33 +1,27 @@
 ﻿{
-  "Parkeren": {
-    "status": "ok",
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "tijd": "2026-12-07T18:05:34Z"
-  },
   "KvkOpenData": {
     "tijd": "2026-12-07T05:31:03Z",
     "melding": "1940248 bv's/nv's verwerkt, waarvan 77833 met status faillissement",
     "seconden": 24,
     "status": "ok"
   },
-  "TenderNed": {
+  "Parkeren": {
+    "seconden": 0,
+    "status": "ok",
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "tarieven vandaag al bijgewerkt"
+  },
+  "Deelmobiliteit": {
+    "seconden": 113,
+    "status": "ok",
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "45 van 52 systemen, 13599 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+  },
+  "NzaWachttijden": {
     "tijd": "2026-12-07T05:31:03Z",
-    "melding": "59 nieuwe publicaties",
-    "seconden": 79,
+    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
+    "seconden": 0,
     "status": "ok"
-  },
-  "OV": {
-    "status": "ok",
-    "seconden": 6,
-    "melding": "live: 12813 ritten, 1164 uitgevallen; meldingen: 555 actief, 7 nieuw",
-    "tijd": "2026-12-07T18:05:34Z"
-  },
-  "Verstoringen": {
-    "status": "ok",
-    "seconden": 65,
-    "melding": "weg: 931 actieve meldingen, 135 nieuw; spoor: niets nieuws",
-    "tijd": "2026-12-07T18:05:34Z"
   },
   "Netcongestie": {
     "tijd": "2026-12-07T05:31:03Z",
@@ -35,22 +29,16 @@
     "seconden": 7,
     "status": "ok"
   },
-  "Laadpunten": {
-    "status": "ok",
-    "seconden": 35,
-    "melding": "76298 locaties, 194372 laadpunten (55242 aan het laden); bestand van 2026-12-07T18:05:39Z",
-    "tijd": "2026-12-07T18:05:34Z"
-  },
   "Energie": {
+    "seconden": 9,
     "status": "ok",
-    "seconden": 8,
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 255, grensstromen 247, day-ahead 384 tijdstippen; TenneT: balance delta: 369 metingen in 6 kwartieren; Historie compleet",
-    "tijd": "2026-12-07T18:05:34Z"
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 263, grensstromen 263, day-ahead 384 tijdstippen; TenneT: balance delta: 373 metingen in 6 kwartieren; Historie compleet"
   },
-  "EnergyZero": {
+  "TenderNed": {
     "tijd": "2026-12-07T05:31:03Z",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "seconden": 4,
+    "melding": "59 nieuwe publicaties",
+    "seconden": 79,
     "status": "ok"
   },
   "RDW": {
@@ -60,21 +48,33 @@
     "status": "ok"
   },
   "NS": {
+    "seconden": 519,
     "status": "ok",
-    "seconden": 535,
-    "melding": "storingen/werkzaamheden: 11 actief, 0 nieuw; drukte: 308 van 308 rijdende treinen, 246 stations, 107 keer drukte hoog",
-    "tijd": "2026-12-07T18:05:34Z"
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "storingen/werkzaamheden: 10 actief, 1 nieuw; drukte: 287 van 287 rijdende treinen, 243 stations, 13 keer drukte hoog"
   },
-  "NzaWachttijden": {
+  "OV": {
+    "seconden": 6,
+    "status": "ok",
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "live: 10987 ritten, 1101 uitgevallen; meldingen: 548 actief, 1 nieuw"
+  },
+  "Laadpunten": {
+    "seconden": 33,
+    "status": "ok",
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "76311 locaties, 194398 laadpunten (56658 aan het laden); bestand van 2026-12-07T19:05:38Z"
+  },
+  "Verstoringen": {
+    "seconden": 59,
+    "status": "ok",
+    "tijd": "2026-12-07T19:05:33Z",
+    "melding": "weg: 965 actieve meldingen, 187 nieuw; spoor: niets nieuws"
+  },
+  "EnergyZero": {
     "tijd": "2026-12-07T05:31:03Z",
-    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
-    "seconden": 0,
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "seconden": 4,
     "status": "ok"
-  },
-  "Deelmobiliteit": {
-    "status": "ok",
-    "seconden": 106,
-    "melding": "45 van 52 systemen, 13580 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "tijd": "2026-12-07T18:05:34Z"
   }
 }
