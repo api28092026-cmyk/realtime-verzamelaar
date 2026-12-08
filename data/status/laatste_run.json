@@ -1,14 +1,8 @@
 ﻿{
-  "Deelmobiliteit": {
-    "melding": "45 van 52 systemen, 13693 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 104,
-    "status": "ok"
-  },
-  "Energie": {
-    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 199, grensstromen 206, day-ahead 288 tijdstippen; TenneT: balance delta: 379 metingen in 6 kwartieren; Historie compleet",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 9,
+  "NzaWachttijden": {
+    "tijd": "2026-12-07T05:31:03Z",
+    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
+    "seconden": 0,
     "status": "ok"
   },
   "Netcongestie": {
@@ -17,34 +11,34 @@
     "seconden": 7,
     "status": "ok"
   },
-  "OV": {
-    "melding": "live: 11198 ritten, 1969 uitgevallen; meldingen: 531 actief, 0 nieuw",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 6,
-    "status": "ok"
-  },
-  "EnergyZero": {
-    "tijd": "2026-12-07T05:31:03Z",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "seconden": 4,
-    "status": "ok"
-  },
-  "TenderNed": {
-    "tijd": "2026-12-07T05:31:03Z",
-    "melding": "59 nieuwe publicaties",
-    "seconden": 79,
+  "Energie": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 207, grensstromen 210, day-ahead 288 tijdstippen; TenneT: balance delta: 395 metingen in 6 kwartieren; Historie compleet",
+    "seconden": 7,
     "status": "ok"
   },
   "Parkeren": {
+    "tijd": "2026-12-08T05:05:32Z",
     "melding": "tarieven vandaag al bijgewerkt",
-    "tijd": "2026-12-08T04:05:49Z",
     "seconden": 0,
     "status": "ok"
   },
-  "NzaWachttijden": {
-    "tijd": "2026-12-07T05:31:03Z",
-    "melding": "laatste peildatum 2026-11-24; volgende update niet voor 2026-12-09",
-    "seconden": 0,
+  "OV": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "live: 13556 ritten, 2026 uitgevallen; meldingen: 534 actief, 5 nieuw",
+    "seconden": 5,
+    "status": "ok"
+  },
+  "NS": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 186 van 186 rijdende treinen, 243 stations, 43 keer drukte hoog",
+    "seconden": 319,
+    "status": "ok"
+  },
+  "Verstoringen": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "weg: 924 actieve meldingen, 125 nieuw; spoor: niets nieuws",
+    "seconden": 46,
     "status": "ok"
   },
   "RDW": {
@@ -53,28 +47,34 @@
     "seconden": 157,
     "status": "ok"
   },
-  "NS": {
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 20 van 20 rijdende treinen, 122 stations, 7 keer drukte hoog",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 43,
-    "status": "ok"
-  },
   "KvkOpenData": {
     "tijd": "2026-12-07T05:31:03Z",
     "melding": "1940248 bv's/nv's verwerkt, waarvan 77833 met status faillissement",
     "seconden": 24,
     "status": "ok"
   },
-  "Laadpunten": {
-    "melding": "76395 locaties, 194620 laadpunten (58098 aan het laden); bestand van 2026-12-08T04:05:54Z",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 29,
+  "TenderNed": {
+    "tijd": "2026-12-07T05:31:03Z",
+    "melding": "59 nieuwe publicaties",
+    "seconden": 79,
     "status": "ok"
   },
-  "Verstoringen": {
-    "melding": "weg: 860 actieve meldingen, 41 nieuw; spoor: niets nieuws",
-    "tijd": "2026-12-08T04:05:49Z",
-    "seconden": 51,
+  "EnergyZero": {
+    "tijd": "2026-12-07T05:31:03Z",
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "seconden": 4,
+    "status": "ok"
+  },
+  "Deelmobiliteit": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "45 van 52 systemen, 13677 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 96,
+    "status": "ok"
+  },
+  "Laadpunten": {
+    "tijd": "2026-12-08T05:05:32Z",
+    "melding": "77219 locaties, 196851 laadpunten (56081 aan het laden); bestand van 2026-12-08T05:05:37Z",
+    "seconden": 25,
     "status": "ok"
   }
 }
