@@ -1613,3 +1613,11 @@
 2026-12-09 18:08:50 [INFO] OV OK in 5 s: live: 13286 ritten, 1570 uitgevallen; meldingen: 575 actief, 0 nieuw
 2026-12-09 18:17:59 [INFO] NS OK in 549 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 313 van 313 rijdende treinen, 251 stations, 31 keer drukte hoog
 2026-12-09 18:18:11 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 259, grensstromen 261, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-09 19:06:30 [INFO] Laadpunten OK in 51 s: 89492 locaties, 224649 laadpunten (70450 aan het laden); bestand van 2026-12-09T19:05:43Z
+2026-12-09 19:06:30 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-09 19:07:25 [WARN] Poging 1 mislukt (https://api.ridecheck.app/gbfs/v3/tilburg/vehicle_status.json): Response status code does not indicate success: 500 (Internal Server Error).. Opnieuw over 5 s.
+2026-12-09 19:08:33 [INFO] Deelmobiliteit OK in 123 s: 44 van 52 systemen, 25735 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-09 19:10:21 [INFO] Verstoringen OK in 107 s: weg: 1241 actieve meldingen, 347 nieuw; spoor: niets nieuws
+2026-12-09 19:10:26 [INFO] OV OK in 6 s: live: 11620 ritten, 1496 uitgevallen; meldingen: 574 actief, 0 nieuw
+2026-12-09 19:17:39 [INFO] NS OK in 433 s: storingen/werkzaamheden: 7 actief, 2 nieuw; drukte: 273 van 273 rijdende treinen, 247 stations, 24 keer drukte hoog
+2026-12-09 19:17:50 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 265, grensstromen 265, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
