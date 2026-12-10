@@ -1733,3 +1733,11 @@
 2026-12-10 09:08:33 [INFO] OV OK in 5 s: live: 16772 ritten, 2232 uitgevallen; meldingen: 596 actief, 21 nieuw
 2026-12-10 09:17:16 [INFO] NS OK in 523 s: storingen/werkzaamheden: 9 actief, 3 nieuw; drukte: 314 van 314 rijdende treinen, 251 stations, 151 keer drukte hoog
 2026-12-10 09:17:25 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 223, grensstromen 226, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 10:06:28 [INFO] Laadpunten OK in 51 s: 89768 locaties, 225375 laadpunten (52045 aan het laden); bestand van 2026-12-10T10:05:40Z
+2026-12-10 10:06:28 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-10 10:08:17 [WARN] Poging 1 mislukt (https://gbfs.goabout.com/2/gbfs.json): The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.. Opnieuw over 5 s.
+2026-12-10 10:08:54 [INFO] Deelmobiliteit OK in 146 s: 44 van 52 systemen, 17831 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle, goabout
+2026-12-10 10:10:41 [INFO] Verstoringen OK in 107 s: weg: 1212 actieve meldingen, 181 nieuw; spoor: niets nieuws
+2026-12-10 10:10:48 [INFO] OV OK in 6 s: live: 15893 ritten, 2102 uitgevallen; meldingen: 590 actief, 2 nieuw
+2026-12-10 10:18:41 [INFO] NS OK in 473 s: storingen/werkzaamheden: 9 actief, 1 nieuw; drukte: 300 van 300 rijdende treinen, 251 stations, 25 keer drukte hoog
+2026-12-10 10:18:48 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 229, grensstromen 228, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 401 (Unauthorized).
