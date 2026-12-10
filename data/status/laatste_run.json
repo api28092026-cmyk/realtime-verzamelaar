@@ -1,67 +1,20 @@
 ﻿{
   "Laadpunten": {
-    "seconden": 26,
-    "melding": "89907 locaties, 225557 laadpunten (75074 aan het laden); bestand van 2026-12-09T23:05:47Z",
     "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
-  },
-  "Verstoringen": {
-    "seconden": 39,
-    "melding": "weg: 1558 actieve meldingen, 72 nieuw; spoor: niets nieuws",
-    "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
-  },
-  "NzaWachttijden": {
-    "status": "ok",
-    "seconden": 14,
-    "tijd": "2026-12-09T05:30:53Z",
-    "melding": "geen nieuwe peildatum na 2026-11-24 (NZa publiceert elke 2 weken)"
-  },
-  "Parkeren": {
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
-  },
-  "NS": {
-    "seconden": 330,
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 194 van 194 rijdende treinen, 247 stations, 46 keer drukte hoog",
-    "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
+    "seconden": 53,
+    "melding": "89907 locaties, 225557 laadpunten (75482 aan het laden); bestand van 2026-12-10T00:05:41Z; indeling: 30 van 129 exploitanten live (42% van de laadpunten)",
+    "tijd": "2026-12-10T00:05:37Z"
   },
   "Deelmobiliteit": {
-    "seconden": 98,
-    "melding": "45 van 52 systemen, 27816 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
     "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
-  },
-  "KvkOpenData": {
-    "status": "ok",
-    "seconden": 30,
-    "tijd": "2026-12-09T05:30:53Z",
-    "melding": "1941248 bv's/nv's verwerkt, waarvan 77844 met status faillissement"
+    "seconden": 87,
+    "melding": "45 van 52 systemen, 27836 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2026-12-10T00:05:37Z"
   },
   "EnergyZero": {
     "status": "fout",
     "tijd": "2026-12-09T05:30:53Z",
     "melding": "Response status code does not indicate success: 503 (Service Unavailable)."
-  },
-  "TenderNed": {
-    "status": "ok",
-    "seconden": 113,
-    "tijd": "2026-12-09T05:30:53Z",
-    "melding": "89 nieuwe publicaties"
-  },
-  "Energie": {
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 277, grensstromen 280, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout",
-    "tijd": "2026-12-09T23:05:42Z"
-  },
-  "OV": {
-    "seconden": 4,
-    "melding": "live: 8822 ritten, 1275 uitgevallen; meldingen: 564 actief, 0 nieuw",
-    "status": "ok",
-    "tijd": "2026-12-09T23:05:42Z"
   },
   "RDW": {
     "status": "ok",
@@ -69,10 +22,57 @@
     "tijd": "2026-12-09T05:30:53Z",
     "melding": "18224 personenauto-registraties sinds 2026-11-29 verwerkt"
   },
+  "TenderNed": {
+    "status": "ok",
+    "seconden": 113,
+    "tijd": "2026-12-09T05:30:53Z",
+    "melding": "89 nieuwe publicaties"
+  },
   "Netcongestie": {
     "status": "ok",
     "seconden": 4,
     "tijd": "2026-12-09T05:30:53Z",
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd"
+  },
+  "KvkOpenData": {
+    "status": "ok",
+    "seconden": 30,
+    "tijd": "2026-12-09T05:30:53Z",
+    "melding": "1941248 bv's/nv's verwerkt, waarvan 77844 met status faillissement"
+  },
+  "NS": {
+    "status": "ok",
+    "seconden": 79,
+    "melding": "stations: 785; storingen/werkzaamheden: 7 actief, 2 nieuw; drukte: 47 van 47 rijdende treinen, 180 stations, 4 keer drukte hoog",
+    "tijd": "2026-12-10T00:05:37Z"
+  },
+  "Energie": {
+    "status": "fout",
+    "tijd": "2026-12-10T00:05:37Z",
+    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 187, grensstromen 188, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
+  },
+  "Verstoringen": {
+    "status": "ok",
+    "seconden": 105,
+    "melding": "weg: 1471 actieve meldingen, 27 nieuw; spoor: niets nieuws",
+    "tijd": "2026-12-10T00:05:37Z"
+  },
+  "NzaWachttijden": {
+    "status": "ok",
+    "seconden": 14,
+    "tijd": "2026-12-09T05:30:53Z",
+    "melding": "geen nieuwe peildatum na 2026-11-24 (NZa publiceert elke 2 weken)"
+  },
+  "OV": {
+    "status": "ok",
+    "seconden": 88,
+    "melding": "dienstregeling: 2875 lijnen, 1501627 geplande ritten in 14 dagen; live: 7475 ritten, 1225 uitgevallen; meldingen: 564 actief, 2 nieuw",
+    "tijd": "2026-12-10T00:05:37Z"
+  },
+  "Parkeren": {
+    "status": "ok",
+    "seconden": 6,
+    "melding": "tarieven: 9872 tariefdelen, 0 nieuw",
+    "tijd": "2026-12-10T00:05:37Z"
   }
 }
