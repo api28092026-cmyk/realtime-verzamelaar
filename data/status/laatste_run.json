@@ -1,30 +1,30 @@
 ﻿{
-  "OV": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "live: 16724 ritten, 2127 uitgevallen; meldingen: 495 actief, 5 nieuw",
-    "seconden": 7,
-    "status": "ok"
-  },
   "NzaWachttijden": {
     "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
     "seconden": 0,
     "status": "ok",
     "tijd": "2026-12-15T05:30:58Z"
   },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "44 van 52 systemen, 17413 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 103,
+  "Verstoringen": {
+    "melding": "weg: 774 actieve meldingen, 200 nieuw; spoor: niets nieuws",
+    "seconden": 115,
+    "tijd": "2026-12-15T12:05:38Z",
     "status": "ok"
-  },
-  "Energie": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 229, grensstromen 232, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout"
   },
   "TenderNed": {
     "melding": "25 nieuwe publicaties",
     "seconden": 36,
+    "status": "ok",
+    "tijd": "2026-12-15T05:30:58Z"
+  },
+  "Energie": {
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 235, grensstromen 236, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-15T12:05:38Z",
+    "status": "fout"
+  },
+  "Netcongestie": {
+    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
+    "seconden": 4,
     "status": "ok",
     "tijd": "2026-12-15T05:30:58Z"
   },
@@ -34,34 +34,40 @@
     "status": "ok",
     "tijd": "2026-12-15T05:30:58Z"
   },
+  "OV": {
+    "melding": "live: 16031 ritten, 2030 uitgevallen; meldingen: 499 actief, 7 nieuw",
+    "seconden": 7,
+    "tijd": "2026-12-15T12:05:38Z",
+    "status": "ok"
+  },
+  "Parkeren": {
+    "melding": "tarieven vandaag al bijgewerkt",
+    "seconden": 0,
+    "tijd": "2026-12-15T12:05:38Z",
+    "status": "ok"
+  },
+  "Laadpunten": {
+    "melding": "90785 locaties, 229123 laadpunten (57069 aan het laden); bestand van 2026-12-15T12:05:43Z",
+    "seconden": 54,
+    "tijd": "2026-12-15T12:05:38Z",
+    "status": "ok"
+  },
+  "Deelmobiliteit": {
+    "melding": "45 van 52 systemen, 17473 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 103,
+    "tijd": "2026-12-15T12:05:38Z",
+    "status": "ok"
+  },
   "EnergyZero": {
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
     "seconden": 4,
     "status": "ok",
     "tijd": "2026-12-15T05:30:58Z"
   },
-  "Netcongestie": {
-    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
-    "seconden": 4,
-    "status": "ok",
-    "tijd": "2026-12-15T05:30:58Z"
-  },
-  "Verstoringen": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "weg: 750 actieve meldingen, 161 nieuw; spoor: niets nieuws",
-    "seconden": 58,
-    "status": "ok"
-  },
   "NS": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 297 van 297 rijdende treinen, 247 stations, 39 keer drukte hoog",
-    "seconden": 551,
-    "status": "ok"
-  },
-  "Laadpunten": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "90755 locaties, 229063 laadpunten (56971 aan het laden); bestand van 2026-12-15T11:05:50Z",
-    "seconden": 31,
+    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 305 van 305 rijdende treinen, 247 stations, 36 keer drukte hoog",
+    "seconden": 490,
+    "tijd": "2026-12-15T12:05:38Z",
     "status": "ok"
   },
   "RDW": {
@@ -69,11 +75,5 @@
     "seconden": 111,
     "status": "ok",
     "tijd": "2026-12-15T05:30:58Z"
-  },
-  "Parkeren": {
-    "tijd": "2026-12-15T11:05:44Z",
-    "melding": "tarieven vandaag al bijgewerkt",
-    "seconden": 0,
-    "status": "ok"
   }
 }
