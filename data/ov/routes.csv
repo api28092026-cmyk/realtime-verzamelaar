@@ -79,8 +79,6 @@
 165770,ARR,Arriva,bus,797
 165806,ARR,Arriva,bus,322
 166017,ARR,Arriva,bus,Stopbus ipv trein
-166031,ARR,Arriva,bus,Stopbus ipv trein
-166036,ARR,Arriva,bus,Taxibus ipv trein
 166038,ARR,Arriva,trein,RE1
 166039,ARR,Arriva,trein,RE18
 166040,ARR,Arriva,trein,RE3
@@ -169,6 +167,8 @@
 167918,ARR,Arriva,bus,657
 167920,ARR,Arriva,bus,659
 167926,ARR,Arriva,bus,539
+167931,ARR,Arriva,bus,Stopbus ipv trein
+167932,ARR,Arriva,bus,Stopbus ipv trein
 166054,BN,Blauwnet,trein,RE20
 166055,BN,Blauwnet,trein,RS20
 166056,BN,Blauwnet,trein,RS21
@@ -519,6 +519,7 @@
 167749,CXX,Connexxion,bus,TXL
 167750,CXX,Connexxion,bus,OVoM
 167751,CXX,Connexxion,bus,OVoM
+167939,CXX,Connexxion,bus,612
 165987,DELIJN,De Lijn,bus,380
 165988,DELIJN,De Lijn,bus,43a
 165989,DELIJN,De Lijn,bus,45
@@ -719,7 +720,6 @@
 161605,GVB,GVB,bus,240
 165533,GVB,GVB,tram,23
 165534,GVB,GVB,tram,28
-165535,GVB,GVB,bus,71
 166764,GVB,GVB,bus,79
 167518,HERMES,Hermes,bus,255
 167519,HERMES,Hermes,bus,256
@@ -773,10 +773,10 @@
 165121,HTM,HTM,tram,2
 165122,HTM,HTM,tram,3
 167623,HTM,HTM,bus,6C
-166053,IFF:BEA,Bentheimer Eisenbahn AG,trein,RB56
-166061,IFF:DB,Deutsche Bahn,trein,RE13
-166062,IFF:DB,Deutsche Bahn,trein,RB51
-166063,IFF:DB,Deutsche Bahn,trein,RB64
+167933,IFF:BEA,Bentheimer Eisenbahn,trein,RB56
+166061,IFF:DB,DB,trein,RE13
+166062,IFF:DB,DB,trein,RB51
+166063,IFF:DB,DB,trein,RB64
 166066,IFF:EUROBAHN,Eurobahn,trein,RB61
 166067,IFF:EU_SLEEPER,European Sleeper,trein,European Sleeper
 166069,IFF:GV,GoVolta,trein,GoVolta
@@ -844,7 +844,6 @@
 166087,NS,NS,bus,Snelbus ipv trein
 166088,NS,NS,bus,Snelbus ipv trein
 166090,NS,NS,bus,Snelbus ipv trein
-166092,NS,NS,bus,Snelbus ipv trein
 166094,NS,NS,bus,Snelbus ipv trein
 166095,NS,NS,bus,Snelbus ipv trein
 166098,NS,NS,bus,Snelbus ipv trein
@@ -856,7 +855,6 @@
 166109,NS,NS,bus,Stopbus ipv trein
 166113,NS,NS,bus,Stopbus ipv trein
 166114,NS,NS,bus,Stopbus ipv trein
-166119,NS,NS,bus,Stopbus ipv trein
 166120,NS,NS,bus,Stopbus ipv trein
 166121,NS,NS,bus,Stopbus ipv trein
 166122,NS,NS,bus,Stopbus ipv trein
@@ -868,12 +866,7 @@
 166139,NS,NS,bus,Taxibus ipv trein
 166141,NS,NS,bus,Snelbus ipv trein
 166142,NS,NS,bus,Snelbus ipv trein
-166143,NS,NS,bus,Snelbus ipv trein
-166151,NS,NS,trein,Intercity
 166156,NS,NS,trein,Intercity
-166160,NS,NS,trein,Intercity
-166172,NS,NS,trein,Intercity
-166173,NS,NS,trein,Intercity
 166187,NS,NS,trein,IC14
 166188,NS,NS,trein,IC145
 166189,NS,NS,trein,IC15
@@ -909,9 +902,6 @@
 166227,NS,NS,trein,ICD18
 166228,NS,NS,trein,ICD38
 166229,NS,NS,trein,ICD7
-166231,NS,NS,bus,Stopbus ipv trein
-166232,NS,NS,bus,Stopbus ipv trein
-166233,NS,NS,bus,Stopbus ipv trein
 166289,NS,NS,trein,S41
 166290,NS,NS,trein,S42
 166291,NS,NS,trein,S43
@@ -948,8 +938,12 @@
 166325,NS,NS,trein,Sprinter
 166327,NS,NS,trein,Sprinter
 166328,NS,NS,bus,Toegankelijke bus
-166924,NS,NS,trein,Intercity
 166928,NS,NS,trein,S79
+167934,NS,NS,bus,Snelbus ipv trein
+167935,NS,NS,bus,Stopbus ipv trein
+167936,NS,NS,bus,Stopbus ipv trein
+167937,NS,NS,trein,Intercity
+167938,NS,NS,bus,Toegankelijke bus
 166329,NSI,NS International,trein,EuroCity
 166330,NSI,NS International,trein,Eurocity Direct
 166331,NSI,NS International,trein,Eurostar
