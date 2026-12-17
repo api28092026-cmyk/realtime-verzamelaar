@@ -1,9 +1,45 @@
 ﻿{
+  "OV": {
+    "melding": "live: 14369 ritten, 1286 uitgevallen; meldingen: 557 actief, 16 nieuw",
+    "status": "ok",
+    "seconden": 4,
+    "tijd": "2026-12-17T15:05:42Z"
+  },
   "Laadpunten": {
-    "seconden": 35,
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "90869 locaties, 229415 laadpunten (55139 aan het laden); bestand van 2026-12-17T14:05:44Z",
-    "status": "ok"
+    "melding": "90898 locaties, 229477 laadpunten (56160 aan het laden); bestand van 2026-12-17T15:05:47Z",
+    "status": "ok",
+    "seconden": 31,
+    "tijd": "2026-12-17T15:05:42Z"
+  },
+  "Deelmobiliteit": {
+    "melding": "45 van 52 systemen, 17687 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "status": "ok",
+    "seconden": 96,
+    "tijd": "2026-12-17T15:05:42Z"
+  },
+  "EnergyZero": {
+    "status": "ok",
+    "tijd": "2026-12-17T05:31:00Z",
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "seconden": 4
+  },
+  "NS": {
+    "melding": "storingen/werkzaamheden: 9 actief, 1 nieuw; drukte: 326 van 326 rijdende treinen, 250 stations, 265 keer drukte hoog",
+    "status": "ok",
+    "seconden": 544,
+    "tijd": "2026-12-17T15:05:42Z"
+  },
+  "RDW": {
+    "status": "ok",
+    "tijd": "2026-12-17T05:31:00Z",
+    "melding": "19548 personenauto-registraties sinds 2026-12-07 verwerkt",
+    "seconden": 111
+  },
+  "Netcongestie": {
+    "status": "ok",
+    "tijd": "2026-12-17T05:31:00Z",
+    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
+    "seconden": 4
   },
   "KvkOpenData": {
     "status": "ok",
@@ -12,40 +48,16 @@
     "seconden": 16
   },
   "Verstoringen": {
-    "seconden": 66,
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "weg: 710 actieve meldingen, 191 nieuw; spoor: niets nieuws",
-    "status": "ok"
-  },
-  "RDW": {
+    "melding": "weg: 763 actieve meldingen, 247 nieuw; spoor: niets nieuws",
     "status": "ok",
-    "tijd": "2026-12-17T05:31:00Z",
-    "melding": "19548 personenauto-registraties sinds 2026-12-07 verwerkt",
-    "seconden": 111
+    "seconden": 59,
+    "tijd": "2026-12-17T15:05:42Z"
   },
   "Parkeren": {
-    "seconden": 0,
-    "tijd": "2026-12-17T14:05:40Z",
     "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok"
-  },
-  "OV": {
-    "seconden": 3,
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "live: 14331 ritten, 1240 uitgevallen; meldingen: 548 actief, 6 nieuw",
-    "status": "ok"
-  },
-  "Netcongestie": {
     "status": "ok",
-    "tijd": "2026-12-17T05:31:00Z",
-    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
-    "seconden": 4
-  },
-  "Deelmobiliteit": {
-    "seconden": 84,
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "45 van 52 systemen, 16794 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok"
+    "seconden": 0,
+    "tijd": "2026-12-17T15:05:42Z"
   },
   "TenderNed": {
     "status": "ok",
@@ -54,26 +66,14 @@
     "seconden": 162
   },
   "Energie": {
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 242, grensstromen 238, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout"
-  },
-  "EnergyZero": {
-    "status": "ok",
-    "tijd": "2026-12-17T05:31:00Z",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "seconden": 4
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "status": "fout",
+    "tijd": "2026-12-17T15:05:42Z"
   },
   "NzaWachttijden": {
     "status": "ok",
     "tijd": "2026-12-17T05:31:00Z",
     "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
     "seconden": 0
-  },
-  "NS": {
-    "seconden": 499,
-    "tijd": "2026-12-17T14:05:40Z",
-    "melding": "storingen/werkzaamheden: 9 actief, 2 nieuw; drukte: 323 van 323 rijdende treinen, 250 stations, 114 keer drukte hoog",
-    "status": "ok"
   }
 }
