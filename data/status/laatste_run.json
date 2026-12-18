@@ -1,19 +1,7 @@
 ﻿{
-  "NzaWachttijden": {
-    "seconden": 0,
-    "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
-    "status": "ok",
-    "tijd": "2026-12-18T05:30:55Z"
-  },
-  "OV": {
-    "melding": "live: 14396 ritten, 1724 uitgevallen; meldingen: 525 actief, 3 nieuw",
-    "seconden": 5,
-    "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
-  },
-  "RDW": {
-    "seconden": 124,
-    "melding": "17859 personenauto-registraties sinds 2026-12-08 verwerkt",
+  "KvkOpenData": {
+    "seconden": 22,
+    "melding": "1945979 bv's/nv's verwerkt, waarvan 77959 met status faillissement",
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
@@ -23,15 +11,27 @@
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
-  "KvkOpenData": {
-    "seconden": 22,
-    "melding": "1945979 bv's/nv's verwerkt, waarvan 77959 met status faillissement",
+  "Laadpunten": {
+    "melding": "81923 locaties, 207147 laadpunten (50388 aan het laden); bestand van 2026-12-18T16:05:54Z",
+    "seconden": 40,
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
+  },
+  "NzaWachttijden": {
+    "seconden": 0,
+    "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
-  "TenderNed": {
-    "seconden": 220,
-    "melding": "184 nieuwe publicaties",
+  "NS": {
+    "melding": "storingen/werkzaamheden: 9 actief, 1 nieuw; drukte: 312 van 312 rijdende treinen, 248 stations, 345 keer drukte hoog",
+    "seconden": 486,
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
+  },
+  "RDW": {
+    "seconden": 124,
+    "melding": "17859 personenauto-registraties sinds 2026-12-08 verwerkt",
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
@@ -41,39 +41,39 @@
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
-  "Laadpunten": {
-    "melding": "81916 locaties, 207123 laadpunten (48829 aan het laden); bestand van 2026-12-18T15:05:51Z",
-    "seconden": 25,
-    "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
-  },
   "Verstoringen": {
-    "melding": "weg: 666 actieve meldingen, 199 nieuw; spoor: niets nieuws",
-    "seconden": 47,
-    "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
+    "melding": "weg: 624 actieve meldingen, 179 nieuw; spoor: niets nieuws",
+    "seconden": 86,
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
   },
   "Parkeren": {
     "melding": "tarieven vandaag al bijgewerkt",
     "seconden": 0,
-    "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
   },
   "Deelmobiliteit": {
-    "melding": "45 van 52 systemen, 22549 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 111,
+    "melding": "45 van 52 systemen, 22925 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 85,
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
+  },
+  "TenderNed": {
+    "seconden": 220,
+    "melding": "184 nieuwe publicaties",
     "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
+    "tijd": "2026-12-18T05:30:55Z"
   },
   "Energie": {
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 248, grensstromen 246, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout",
-    "tijd": "2026-12-18T15:05:45Z"
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 248, grensstromen 248, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "fout"
   },
-  "NS": {
-    "melding": "storingen/werkzaamheden: 9 actief, 1 nieuw; drukte: 312 van 312 rijdende treinen, 250 stations, 246 keer drukte hoog",
-    "seconden": 567,
-    "status": "ok",
-    "tijd": "2026-12-18T15:05:45Z"
+  "OV": {
+    "melding": "live: 13789 ritten, 1666 uitgevallen; meldingen: 505 actief, 11 nieuw",
+    "seconden": 4,
+    "tijd": "2026-12-18T16:05:50Z",
+    "status": "ok"
   }
 }
