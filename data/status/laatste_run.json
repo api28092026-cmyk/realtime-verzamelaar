@@ -1,26 +1,9 @@
 ﻿{
-  "NS": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 494,
-    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 284 van 284 rijdende treinen, 246 stations, 44 keer drukte hoog",
-    "status": "ok"
-  },
-  "NzaWachttijden": {
-    "seconden": 0,
-    "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
+  "OV": {
+    "seconden": 4,
     "status": "ok",
-    "tijd": "2026-12-18T05:30:55Z"
-  },
-  "Energie": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 249, grensstromen 264, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout"
-  },
-  "Verstoringen": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 59,
-    "melding": "weg: 558 actieve meldingen, 139 nieuw; spoor: niets nieuws",
-    "status": "ok"
+    "melding": "live: 9038 ritten, 1273 uitgevallen; meldingen: 487 actief, 0 nieuw",
+    "tijd": "2026-12-18T21:05:42Z"
   },
   "KvkOpenData": {
     "seconden": 22,
@@ -28,21 +11,33 @@
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
-  "TenderNed": {
-    "seconden": 220,
-    "melding": "184 nieuwe publicaties",
+  "Parkeren": {
+    "seconden": 0,
     "status": "ok",
-    "tijd": "2026-12-18T05:30:55Z"
+    "melding": "tarieven vandaag al bijgewerkt",
+    "tijd": "2026-12-18T21:05:42Z"
   },
-  "EnergyZero": {
-    "seconden": 4,
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+  "Laadpunten": {
+    "seconden": 24,
     "status": "ok",
-    "tijd": "2026-12-18T05:30:55Z"
+    "melding": "81927 locaties, 207154 laadpunten (54565 aan het laden); bestand van 2026-12-18T21:05:46Z",
+    "tijd": "2026-12-18T21:05:42Z"
   },
   "Netcongestie": {
     "seconden": 4,
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
+    "status": "ok",
+    "tijd": "2026-12-18T05:30:55Z"
+  },
+  "Deelmobiliteit": {
+    "seconden": 97,
+    "status": "ok",
+    "melding": "45 van 52 systemen, 21655 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2026-12-18T21:05:42Z"
+  },
+  "NzaWachttijden": {
+    "seconden": 0,
+    "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
@@ -52,28 +47,33 @@
     "status": "ok",
     "tijd": "2026-12-18T05:30:55Z"
   },
-  "Laadpunten": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 28,
-    "melding": "81927 locaties, 207152 laadpunten (52619 aan het laden); bestand van 2026-12-18T19:06:11Z",
-    "status": "ok"
+  "Verstoringen": {
+    "seconden": 47,
+    "status": "ok",
+    "melding": "weg: 603 actieve meldingen, 188 nieuw; spoor: niets nieuws",
+    "tijd": "2026-12-18T21:05:42Z"
   },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 104,
-    "melding": "44 van 52 systemen, 21238 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok"
+  "NS": {
+    "seconden": 393,
+    "status": "ok",
+    "melding": "storingen/werkzaamheden: 9 actief, 2 nieuw; drukte: 236 van 236 rijdende treinen, 244 stations, 41 keer drukte hoog",
+    "tijd": "2026-12-18T21:05:42Z"
   },
-  "OV": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 5,
-    "melding": "live: 10386 ritten, 1382 uitgevallen; meldingen: 500 actief, 3 nieuw",
-    "status": "ok"
+  "EnergyZero": {
+    "seconden": 4,
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "status": "ok",
+    "tijd": "2026-12-18T05:30:55Z"
   },
-  "Parkeren": {
-    "tijd": "2026-12-18T19:06:06Z",
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok"
+  "TenderNed": {
+    "seconden": 220,
+    "melding": "184 nieuwe publicaties",
+    "status": "ok",
+    "tijd": "2026-12-18T05:30:55Z"
+  },
+  "Energie": {
+    "tijd": "2026-12-18T21:05:42Z",
+    "status": "fout",
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 249, grensstromen 272, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
   }
 }
