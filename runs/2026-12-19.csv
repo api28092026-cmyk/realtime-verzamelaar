@@ -919,3 +919,7 @@ tijd_utc,bron,status,items,rijen,duur_s,fout
 2026-12-19T19:05:27Z,npr,ok,269,102,19.7,
 2026-12-19T19:05:27Z,amsterdam,ok,68,26,1.1,
 2026-12-19T19:05:27Z,vrachtwagen,ok,8,1,0.7,
+2026-12-19T19:10:35Z,laadpunten,ok,207299,1371,6.8,
+2026-12-19T19:10:35Z,npr,ok,269,131,15.7,
+2026-12-19T19:10:35Z,amsterdam,fout,0,0,46.5,URLError: <urlopen error timed out>
+2026-12-19T19:10:35Z,vrachtwagen,ok,8,0,0.3,
