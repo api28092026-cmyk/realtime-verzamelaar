@@ -1,18 +1,60 @@
 ﻿{
-  "Energie": {
-    "status": "fout",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 198, grensstromen 200, day-ahead 192 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
-  },
-  "NS": {
+  "Verstoringen": {
     "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 13 van 13 rijdende treinen, 32 stations, 0 keer drukte hoog",
-    "seconden": 25
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 121,
+    "melding": "weg: 445 actieve meldingen, 19 nieuw; spoor: niets nieuws"
+  },
+  "RDW": {
+    "seconden": 121,
+    "melding": "21480 personenauto-registraties sinds 2026-12-09 verwerkt",
+    "status": "ok",
+    "tijd": "2026-12-19T05:31:00Z"
   },
   "TenderNed": {
     "seconden": 45,
     "melding": "38 nieuwe publicaties",
+    "status": "ok",
+    "tijd": "2026-12-19T05:31:00Z"
+  },
+  "NS": {
+    "status": "ok",
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 39,
+    "melding": "storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 21 van 21 rijdende treinen, 68 stations, 0 keer drukte hoog"
+  },
+  "Parkeren": {
+    "status": "ok",
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt"
+  },
+  "Laadpunten": {
+    "status": "ok",
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 50,
+    "melding": "82000 locaties, 207361 laadpunten (53651 aan het laden); bestand van 2026-12-20T04:05:52Z"
+  },
+  "Energie": {
+    "status": "fout",
+    "tijd": "2026-12-20T04:05:47Z",
+    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 204, grensstromen 205, day-ahead 192 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
+  },
+  "OV": {
+    "status": "ok",
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 4,
+    "melding": "live: 10342 ritten, 1789 uitgevallen; meldingen: 419 actief, 0 nieuw"
+  },
+  "Deelmobiliteit": {
+    "status": "ok",
+    "tijd": "2026-12-20T04:05:47Z",
+    "seconden": 90,
+    "melding": "45 van 52 systemen, 24660 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+  },
+  "KvkOpenData": {
+    "seconden": 20,
+    "melding": "1946686 bv's/nv's verwerkt, waarvan 77962 met status faillissement",
     "status": "ok",
     "tijd": "2026-12-19T05:31:00Z"
   },
@@ -27,48 +69,6 @@
     "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23",
     "status": "ok",
     "tijd": "2026-12-19T05:31:00Z"
-  },
-  "Deelmobiliteit": {
-    "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "44 van 52 systemen, 24533 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 79
-  },
-  "KvkOpenData": {
-    "seconden": 20,
-    "melding": "1946686 bv's/nv's verwerkt, waarvan 77962 met status faillissement",
-    "status": "ok",
-    "tijd": "2026-12-19T05:31:00Z"
-  },
-  "Laadpunten": {
-    "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "82000 locaties, 207361 laadpunten (53648 aan het laden); bestand van 2026-12-20T03:05:58Z",
-    "seconden": 28
-  },
-  "Parkeren": {
-    "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "tarieven vandaag al bijgewerkt",
-    "seconden": 0
-  },
-  "Verstoringen": {
-    "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "weg: 445 actieve meldingen, 15 nieuw; spoor: niets nieuws",
-    "seconden": 54
-  },
-  "RDW": {
-    "seconden": 121,
-    "melding": "21480 personenauto-registraties sinds 2026-12-09 verwerkt",
-    "status": "ok",
-    "tijd": "2026-12-19T05:31:00Z"
-  },
-  "OV": {
-    "status": "ok",
-    "tijd": "2026-12-20T03:05:55Z",
-    "melding": "live: 10310 ritten, 1790 uitgevallen; meldingen: 424 actief, 0 nieuw",
-    "seconden": 3
   },
   "Netcongestie": {
     "seconden": 4,
