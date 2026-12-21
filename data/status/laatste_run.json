@@ -1,21 +1,21 @@
 ﻿{
-  "OV": {
-    "seconden": 4,
-    "melding": "live: 14451 ritten, 1320 uitgevallen; meldingen: 404 actief, 3 nieuw",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
-  },
-  "NS": {
-    "seconden": 496,
-    "melding": "storingen/werkzaamheden: 12 actief, 1 nieuw; drukte: 294 van 294 rijdende treinen, 246 stations, 8 keer drukte hoog",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
+  "Deelmobiliteit": {
+    "status": "ok",
+    "seconden": 83,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "45 van 52 systemen, 21563 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
   },
   "Verstoringen": {
-    "seconden": 45,
-    "melding": "weg: 577 actieve meldingen, 138 nieuw; spoor: niets nieuws",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
+    "status": "ok",
+    "seconden": 51,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "weg: 595 actieve meldingen, 162 nieuw; spoor: niets nieuws"
+  },
+  "RDW": {
+    "status": "ok",
+    "melding": "21977 personenauto-registraties sinds 2026-12-11 verwerkt",
+    "seconden": 137,
+    "tijd": "2026-12-21T05:31:00Z"
   },
   "NzaWachttijden": {
     "status": "ok",
@@ -23,16 +23,16 @@
     "seconden": 0,
     "tijd": "2026-12-21T05:31:00Z"
   },
+  "Laadpunten": {
+    "status": "ok",
+    "seconden": 26,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "82120 locaties, 207903 laadpunten (45927 aan het laden); bestand van 2026-12-21T13:05:44Z"
+  },
   "KvkOpenData": {
     "status": "ok",
     "melding": "1946686 bv's/nv's verwerkt, waarvan 77962 met status faillissement",
     "seconden": 26,
-    "tijd": "2026-12-21T05:31:00Z"
-  },
-  "TenderNed": {
-    "status": "ok",
-    "melding": "90 nieuwe publicaties",
-    "seconden": 101,
     "tijd": "2026-12-21T05:31:00Z"
   },
   "Netcongestie": {
@@ -41,39 +41,39 @@
     "seconden": 4,
     "tijd": "2026-12-21T05:31:00Z"
   },
-  "Laadpunten": {
-    "seconden": 23,
-    "melding": "82107 locaties, 207873 laadpunten (46096 aan het laden); bestand van 2026-12-21T12:05:43Z",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
-  },
-  "Parkeren": {
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
-  },
-  "RDW": {
+  "NS": {
     "status": "ok",
-    "melding": "21977 personenauto-registraties sinds 2026-12-11 verwerkt",
-    "seconden": 137,
-    "tijd": "2026-12-21T05:31:00Z"
-  },
-  "Deelmobiliteit": {
-    "seconden": 97,
-    "melding": "45 van 52 systemen, 21585 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "tijd": "2026-12-21T12:05:39Z",
-    "status": "ok"
+    "seconden": 500,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "storingen/werkzaamheden: 11 actief, 0 nieuw; drukte: 305 van 305 rijdende treinen, 246 stations, 12 keer drukte hoog"
   },
   "Energie": {
-    "tijd": "2026-12-21T12:05:39Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 237, grensstromen 234, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout"
+    "status": "fout",
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 237, grensstromen 240, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
+  },
+  "OV": {
+    "status": "ok",
+    "seconden": 3,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "live: 13793 ritten, 1251 uitgevallen; meldingen: 404 actief, 5 nieuw"
+  },
+  "Parkeren": {
+    "status": "ok",
+    "seconden": 0,
+    "tijd": "2026-12-21T13:05:39Z",
+    "melding": "tarieven vandaag al bijgewerkt"
   },
   "EnergyZero": {
     "status": "ok",
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
     "seconden": 6,
+    "tijd": "2026-12-21T05:31:00Z"
+  },
+  "TenderNed": {
+    "status": "ok",
+    "melding": "90 nieuwe publicaties",
+    "seconden": 101,
     "tijd": "2026-12-21T05:31:00Z"
   }
 }
