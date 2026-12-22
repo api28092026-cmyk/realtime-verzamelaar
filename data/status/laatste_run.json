@@ -1,20 +1,15 @@
 ﻿{
-  "TenderNed": {
-    "seconden": 17,
-    "tijd": "2026-12-22T05:30:55Z",
+  "Laadpunten": {
     "status": "ok",
-    "melding": "12 nieuwe publicaties"
+    "melding": "82282 locaties, 208692 laadpunten (50186 aan het laden); bestand van 2026-12-22T17:05:56Z",
+    "tijd": "2026-12-22T17:05:51Z",
+    "seconden": 33
   },
-  "NS": {
-    "tijd": "2026-12-22T16:05:59Z",
+  "Deelmobiliteit": {
     "status": "ok",
-    "melding": "storingen/werkzaamheden: 9 actief, 0 nieuw; drukte: 307 van 307 rijdende treinen, 251 stations, 325 keer drukte hoog",
-    "seconden": 541
-  },
-  "Energie": {
-    "status": "fout",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 249, grensstromen 247, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "tijd": "2026-12-22T16:05:59Z"
+    "melding": "45 van 52 systemen, 25778 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2026-12-22T17:05:51Z",
+    "seconden": 96
   },
   "RDW": {
     "seconden": 110,
@@ -29,22 +24,9 @@
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd"
   },
   "OV": {
-    "tijd": "2026-12-22T16:05:59Z",
-    "status": "ok",
-    "melding": "live: 16791 ritten, 1453 uitgevallen; meldingen: 415 actief, 1 nieuw",
-    "seconden": 6
-  },
-  "EnergyZero": {
-    "seconden": 5,
-    "tijd": "2026-12-22T05:30:55Z",
-    "status": "ok",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen"
-  },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-22T16:05:59Z",
-    "status": "ok",
-    "melding": "44 van 52 systemen, 24078 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 103
+    "status": "fout",
+    "melding": "Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-22T17:05:51Z"
   },
   "NzaWachttijden": {
     "seconden": 0,
@@ -52,17 +34,34 @@
     "status": "ok",
     "melding": "laatste peildatum 2026-12-08; volgende update niet voor 2026-12-23"
   },
+  "Energie": {
+    "status": "fout",
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 255, grensstromen 254, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-22T17:05:51Z"
+  },
+  "EnergyZero": {
+    "seconden": 5,
+    "tijd": "2026-12-22T05:30:55Z",
+    "status": "ok",
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen"
+  },
   "Parkeren": {
-    "tijd": "2026-12-22T16:05:59Z",
     "status": "ok",
     "melding": "tarieven vandaag al bijgewerkt",
+    "tijd": "2026-12-22T17:05:51Z",
     "seconden": 0
   },
   "Verstoringen": {
-    "tijd": "2026-12-22T16:05:59Z",
     "status": "ok",
-    "melding": "weg: 566 actieve meldingen, 143 nieuw; spoor: niets nieuws",
-    "seconden": 62
+    "melding": "weg: 546 actieve meldingen, 121 nieuw; spoor: niets nieuws",
+    "tijd": "2026-12-22T17:05:51Z",
+    "seconden": 68
+  },
+  "TenderNed": {
+    "seconden": 17,
+    "tijd": "2026-12-22T05:30:55Z",
+    "status": "ok",
+    "melding": "12 nieuwe publicaties"
   },
   "KvkOpenData": {
     "seconden": 25,
@@ -70,10 +69,10 @@
     "status": "ok",
     "melding": "1948351 bv's/nv's verwerkt, waarvan 77965 met status faillissement"
   },
-  "Laadpunten": {
-    "tijd": "2026-12-22T16:05:59Z",
+  "NS": {
     "status": "ok",
-    "melding": "82259 locaties, 208654 laadpunten (49328 aan het laden); bestand van 2026-12-22T16:06:05Z",
-    "seconden": 31
+    "melding": "storingen/werkzaamheden: 9 actief, 0 nieuw; drukte: 301 van 301 rijdende treinen, 251 stations, 190 keer drukte hoog",
+    "tijd": "2026-12-22T17:05:51Z",
+    "seconden": 496
   }
 }
