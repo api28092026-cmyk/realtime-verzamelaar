@@ -1,9 +1,9 @@
 ﻿{
-  "NzaWachttijden": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 12,
-    "melding": "geen nieuwe peildatum na 2026-12-08 (NZa publiceert elke 2 weken)",
-    "status": "ok"
+  "Laadpunten": {
+    "melding": "82277 locaties, 208719 laadpunten (53181 aan het laden); bestand van 2026-12-23T06:06:07Z",
+    "status": "ok",
+    "seconden": 29,
+    "tijd": "2026-12-23T06:06:02Z"
   },
   "EnergyZero": {
     "tijd": "2026-12-23T05:30:54Z",
@@ -11,52 +11,11 @@
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
     "status": "ok"
   },
-  "OV": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 5,
-    "melding": "live: 22877 ritten, 2209 uitgevallen; meldingen: 408 actief, 0 nieuw",
-    "status": "ok"
-  },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 103,
-    "melding": "45 van 52 systemen, 27805 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok"
-  },
-  "Laadpunten": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 34,
-    "melding": "82277 locaties, 208719 laadpunten (55102 aan het laden); bestand van 2026-12-23T05:37:52Z",
-    "status": "ok"
-  },
-  "Verstoringen": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 75,
-    "melding": "weg: 412 actieve meldingen, 64 nieuw; spoor: niets nieuws",
-    "status": "ok"
-  },
-  "Netcongestie": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 4,
-    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
-    "status": "ok"
-  },
-  "Energie": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 207, grensstromen 208, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "status": "fout"
-  },
-  "NS": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 431,
-    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 258 van 258 rijdende treinen, 250 stations, 0 keer drukte hoog",
-    "status": "ok"
-  },
   "Parkeren": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 0,
     "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok"
+    "status": "ok",
+    "seconden": 0,
+    "tijd": "2026-12-23T06:06:02Z"
   },
   "KvkOpenData": {
     "tijd": "2026-12-23T05:30:54Z",
@@ -70,10 +29,51 @@
     "melding": "231 nieuwe publicaties",
     "status": "ok"
   },
+  "Energie": {
+    "melding": "Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 213, grensstromen 212, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
+    "status": "fout",
+    "tijd": "2026-12-23T06:06:02Z"
+  },
+  "NS": {
+    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 286 van 286 rijdende treinen, 250 stations, 6 keer drukte hoog",
+    "status": "ok",
+    "seconden": 501,
+    "tijd": "2026-12-23T06:06:02Z"
+  },
   "RDW": {
     "tijd": "2026-12-23T05:30:54Z",
     "seconden": 132,
     "melding": "19758 personenauto-registraties sinds 2026-12-13 verwerkt",
     "status": "ok"
+  },
+  "Deelmobiliteit": {
+    "melding": "44 van 52 systemen, 27660 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "status": "ok",
+    "seconden": 103,
+    "tijd": "2026-12-23T06:06:02Z"
+  },
+  "Netcongestie": {
+    "tijd": "2026-12-23T05:30:54Z",
+    "seconden": 4,
+    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
+    "status": "ok"
+  },
+  "NzaWachttijden": {
+    "tijd": "2026-12-23T05:30:54Z",
+    "seconden": 12,
+    "melding": "geen nieuwe peildatum na 2026-12-08 (NZa publiceert elke 2 weken)",
+    "status": "ok"
+  },
+  "OV": {
+    "melding": "live: 23475 ritten, 2187 uitgevallen; meldingen: 407 actief, 0 nieuw",
+    "status": "ok",
+    "seconden": 6,
+    "tijd": "2026-12-23T06:06:02Z"
+  },
+  "Verstoringen": {
+    "melding": "weg: 441 actieve meldingen, 55 nieuw; spoor: niets nieuws",
+    "status": "ok",
+    "seconden": 62,
+    "tijd": "2026-12-23T06:06:02Z"
   }
 }
