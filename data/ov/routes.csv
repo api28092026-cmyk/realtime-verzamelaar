@@ -168,6 +168,9 @@
 167926,ARR,Arriva,bus,539
 167931,ARR,Arriva,bus,Stopbus ipv trein
 167932,ARR,Arriva,bus,Stopbus ipv trein
+167959,ARR,Arriva,bus,Stopbus ipv trein
+167960,ARR,Arriva,bus,Stopbus ipv trein
+167961,ARR,Arriva,bus,Taxibus ipv trein
 166054,BN,Blauwnet,trein,RE20
 166055,BN,Blauwnet,trein,RS20
 166056,BN,Blauwnet,trein,RS21
@@ -760,7 +763,6 @@
 159483,HTM,HTM,tram,34
 159484,HTM,HTM,tram,2
 162521,HTM,HTM,tram,19
-163021,HTM,HTM,bus,50
 164016,HTM,HTM,bus,23
 165121,HTM,HTM,tram,2
 165122,HTM,HTM,tram,3
@@ -770,6 +772,7 @@
 166062,IFF:DB,DB,trein,RB51
 166063,IFF:DB,DB,trein,RB64
 166066,IFF:EUROBAHN,Eurobahn,trein,RB61
+167962,IFF:EUROBAHN,Eurobahn,bus,Stopbus ipv trein
 166067,IFF:EU_SLEEPER,European Sleeper,trein,European Sleeper
 166069,IFF:GV,GoVolta,trein,GoVolta
 166070,IFF:GV,GoVolta,trein,GoVolta
@@ -929,6 +932,8 @@
 167936,NS,NS,bus,Stopbus ipv trein
 167937,NS,NS,trein,Intercity
 167938,NS,NS,bus,Toegankelijke bus
+167963,NS,NS,bus,Stopbus ipv trein
+167964,NS,NS,trein,Intercity
 166329,NSI,NS International,trein,EuroCity
 166330,NSI,NS International,trein,Eurocity Direct
 166331,NSI,NS International,trein,Eurostar
@@ -1641,6 +1646,14 @@
 164961,QBUZZ,Qbuzz,bus,142
 167344,QBUZZ,Qbuzz,bus,73
 167952,QBUZZ,Qbuzz,bus,1
+167966,QBUZZ,Qbuzz,bus,103
+167967,QBUZZ,Qbuzz,bus,107
+167968,QBUZZ,Qbuzz,bus,109
+167969,QBUZZ,Qbuzz,bus,110
+167970,QBUZZ,Qbuzz,bus,209
+167971,QBUZZ,Qbuzz,bus,15
+167972,QBUZZ,Qbuzz,bus,17
+167973,QBUZZ,Qbuzz,bus,801
 152855,RET,RET,bus,52
 152896,RET,RET,bus,547
 152897,RET,RET,bus,567
@@ -1653,7 +1666,6 @@
 152905,RET,RET,bus,610
 152906,RET,RET,bus,612
 163627,RET,RET,bus,1
-163628,RET,RET,bus,2
 163629,RET,RET,bus,3
 163630,RET,RET,bus,4
 163631,RET,RET,bus,5
@@ -1732,7 +1744,6 @@
 163972,RET,RET,tram,4
 165123,RET,RET,tram,7
 165985,RET,RET,bus,7
-165986,RET,RET,tram,8
 167957,RET,RET,bus,2
 167958,RET,RET,tram,8
 166344,RNET,R-net,trein,S86
@@ -2164,6 +2175,7 @@
 167745,RRREIS,RRReis,bus,191
 167747,RRREIS,RRReis,bus,193
 167927,RRREIS,RRReis,bus,1
+167965,RRREIS,RRReis,bus,Stopbus ipv trein
 134174,TESO,TESO,veerboot,TESO
 161711,TRANSDEV,Transdev,bus,7
 161712,TRANSDEV,Transdev,bus,8
@@ -2173,7 +2185,6 @@
 167223,TRANSDEV,Transdev,bus,5
 167224,TRANSDEV,Transdev,bus,6
 167225,TRANSDEV,Transdev,bus,9
-167226,TRANSDEV,Transdev,bus,N32
 167227,TRANSDEV,Transdev,bus,100
 167228,TRANSDEV,Transdev,bus,104
 167229,TRANSDEV,Transdev,bus,106
@@ -2239,6 +2250,7 @@
 167616,TRANSDEV,Transdev,bus,Flex
 167617,TRANSDEV,Transdev,bus,Flex
 167618,TRANSDEV,Transdev,bus,Flex
+167974,TRANSDEV,Transdev,bus,N32
 141806,UOV,U-OV,bus,56
 141807,UOV,U-OV,bus,58
 141808,UOV,U-OV,bus,59
