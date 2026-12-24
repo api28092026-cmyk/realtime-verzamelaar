@@ -1,26 +1,15 @@
 ﻿{
-  "Parkeren": {
-    "seconden": 0,
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "ok",
-    "melding": "tarieven vandaag al bijgewerkt"
-  },
-  "Energie": {
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "fout",
-    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
-  },
-  "Laadpunten": {
-    "seconden": 30,
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "ok",
-    "melding": "81056 locaties, 206126 laadpunten (48646 aan het laden); bestand van 2026-12-24T16:06:05Z"
-  },
   "EnergyZero": {
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
     "seconden": 4,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
+  },
+  "Deelmobiliteit": {
+    "seconden": 103,
+    "status": "ok",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "44 van 52 systemen, 26666 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
   },
   "Netcongestie": {
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
@@ -28,29 +17,17 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "OV": {
-    "seconden": 5,
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "ok",
-    "melding": "live: 11764 ritten, 1578 uitgevallen; meldingen: 471 actief, 7 nieuw"
-  },
-  "Deelmobiliteit": {
-    "seconden": 103,
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "ok",
-    "melding": "44 van 52 systemen, 26871 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
-  },
   "RDW": {
     "melding": "23144 personenauto-registraties sinds 2026-12-14 verwerkt",
     "seconden": 130,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "NS": {
-    "seconden": 542,
-    "tijd": "2026-12-24T16:06:00Z",
+  "Parkeren": {
+    "seconden": 0,
     "status": "ok",
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 314 van 314 rijdende treinen, 252 stations, 55 keer drukte hoog"
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "tarieven vandaag al bijgewerkt"
   },
   "TenderNed": {
     "melding": "97 nieuwe publicaties",
@@ -64,16 +41,39 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
+  "Laadpunten": {
+    "seconden": 30,
+    "status": "ok",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "81060 locaties, 206135 laadpunten (49125 aan het laden); bestand van 2026-12-24T17:06:03Z"
+  },
+  "NS": {
+    "seconden": 550,
+    "status": "ok",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 320 van 320 rijdende treinen, 251 stations, 22 keer drukte hoog"
+  },
+  "OV": {
+    "seconden": 5,
+    "status": "ok",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "live: 11832 ritten, 1496 uitgevallen; meldingen: 469 actief, 3 nieuw"
+  },
+  "Energie": {
+    "status": "fout",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
+  },
+  "Verstoringen": {
+    "seconden": 61,
+    "status": "ok",
+    "tijd": "2026-12-24T17:05:57Z",
+    "melding": "weg: 459 actieve meldingen, 79 nieuw; spoor: niets nieuws"
+  },
   "NzaWachttijden": {
     "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
     "seconden": 12,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
-  },
-  "Verstoringen": {
-    "seconden": 63,
-    "tijd": "2026-12-24T16:06:00Z",
-    "status": "ok",
-    "melding": "weg: 507 actieve meldingen, 104 nieuw; spoor: niets nieuws"
   }
 }
