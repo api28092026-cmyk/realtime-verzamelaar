@@ -4210,3 +4210,11 @@
 2026-12-23 23:15:22 [INFO] NS OK in 299 s: storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 183 van 183 rijdende treinen, 244 stations, 0 keer drukte hoog
 2026-12-23 23:17:26 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-21&end=2026-12-24): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-23 23:19:35 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-24 00:06:20 [INFO] Laadpunten OK in 38 s: 82395 locaties, 208999 laadpunten (57553 aan het laden); bestand van 2026-12-24T00:05:45Z; indeling: 30 van 129 exploitanten live (76% van de laadpunten)
+2026-12-24 00:06:24 [INFO] Parkeren OK in 4 s: tarieven: 10098 tariefdelen, 26 nieuw
+2026-12-24 00:07:49 [INFO] Deelmobiliteit OK in 85 s: 45 van 52 systemen, 28069 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-24 00:09:09 [INFO] Verstoringen OK in 80 s: weg: 391 actieve meldingen, 25 nieuw; spoor: niets nieuws
+2026-12-24 00:09:58 [INFO] OV OK in 49 s: dienstregeling: 2412 lijnen, 1388404 geplande ritten in 14 dagen; live: 10467 ritten, 1124 uitgevallen; meldingen: 431 actief, 0 nieuw
+2026-12-24 00:11:14 [INFO] NS OK in 76 s: stations: 788; storingen/werkzaamheden: 4 actief, 1 nieuw; drukte: 45 van 45 rijdende treinen, 173 stations, 0 keer drukte hoog
+2026-12-24 00:13:16 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-22&end=2026-12-25): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-24 00:15:26 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
