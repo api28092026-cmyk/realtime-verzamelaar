@@ -4305,3 +4305,11 @@
 2026-12-24 09:17:36 [INFO] NS OK in 538 s: storingen/werkzaamheden: 5 actief, 1 nieuw; drukte: 312 van 312 rijdende treinen, 252 stations, 25 keer drukte hoog
 2026-12-24 09:19:39 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-22&end=2026-12-25): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-24 09:21:48 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-24 10:06:21 [INFO] Laadpunten OK in 35 s: 74145 locaties, 191173 laadpunten (39024 aan het laden); bestand van 2026-12-24T10:05:50Z
+2026-12-24 10:06:21 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-24 10:07:59 [INFO] Deelmobiliteit OK in 98 s: 45 van 52 systemen, 26444 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-24 10:09:16 [INFO] Verstoringen OK in 77 s: weg: 510 actieve meldingen, 104 nieuw; spoor: niets nieuws
+2026-12-24 10:09:20 [INFO] OV OK in 4 s: live: 14806 ritten, 1951 uitgevallen; meldingen: 455 actief, 7 nieuw
+2026-12-24 10:17:49 [INFO] NS OK in 509 s: storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 304 van 304 rijdende treinen, 249 stations, 20 keer drukte hoog
+2026-12-24 10:17:53 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-22&end=2026-12-25): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
+2026-12-24 10:18:02 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
