@@ -1,19 +1,25 @@
 ﻿{
-  "Parkeren": {
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok",
-    "seconden": 0,
-    "tijd": "2026-12-24T11:05:42Z"
-  },
   "Deelmobiliteit": {
-    "melding": "45 van 52 systemen, 26325 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok",
+    "melding": "45 van 52 systemen, 26322 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
     "seconden": 109,
-    "tijd": "2026-12-24T11:05:42Z"
+    "status": "ok",
+    "tijd": "2026-12-24T12:05:44Z"
+  },
+  "RDW": {
+    "melding": "23144 personenauto-registraties sinds 2026-12-14 verwerkt",
+    "seconden": 130,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
   },
   "Netcongestie": {
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
     "seconden": 4,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "NzaWachttijden": {
+    "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
+    "seconden": 12,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
@@ -24,33 +30,16 @@
     "tijd": "2026-12-24T05:31:06Z"
   },
   "NS": {
-    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 311 van 311 rijdende treinen, 249 stations, 26 keer drukte hoog",
+    "melding": "storingen/werkzaamheden: 6 actief, 2 nieuw; drukte: 310 van 310 rijdende treinen, 249 stations, 39 keer drukte hoog",
+    "seconden": 523,
     "status": "ok",
-    "seconden": 529,
-    "tijd": "2026-12-24T11:05:42Z"
+    "tijd": "2026-12-24T12:05:44Z"
   },
-  "RDW": {
-    "melding": "23144 personenauto-registraties sinds 2026-12-14 verwerkt",
-    "seconden": 130,
+  "Parkeren": {
+    "melding": "tarieven vandaag al bijgewerkt",
+    "seconden": 0,
     "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
-  "NzaWachttijden": {
-    "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
-    "seconden": 12,
-    "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
-  "OV": {
-    "melding": "live: 14225 ritten, 1908 uitgevallen; meldingen: 454 actief, 3 nieuw",
-    "status": "ok",
-    "seconden": 5,
-    "tijd": "2026-12-24T11:05:42Z"
-  },
-  "Energie": {
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout",
-    "tijd": "2026-12-24T11:05:42Z"
+    "tijd": "2026-12-24T12:05:44Z"
   },
   "TenderNed": {
     "melding": "97 nieuwe publicaties",
@@ -58,22 +47,33 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
+  "Verstoringen": {
+    "melding": "weg: 520 actieve meldingen, 112 nieuw; spoor: niets nieuws",
+    "seconden": 68,
+    "status": "ok",
+    "tijd": "2026-12-24T12:05:44Z"
+  },
+  "Laadpunten": {
+    "melding": "81047 locaties, 206108 laadpunten (45000 aan het laden); bestand van 2026-12-24T12:05:48Z",
+    "seconden": 34,
+    "status": "ok",
+    "tijd": "2026-12-24T12:05:44Z"
+  },
+  "OV": {
+    "melding": "live: 13661 ritten, 1852 uitgevallen; meldingen: 459 actief, 9 nieuw",
+    "seconden": 5,
+    "status": "ok",
+    "tijd": "2026-12-24T12:05:44Z"
+  },
+  "Energie": {
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "status": "fout",
+    "tijd": "2026-12-24T12:05:44Z"
+  },
   "KvkOpenData": {
     "melding": "1949269 bv's/nv's verwerkt, waarvan 77965 met status faillissement",
     "seconden": 19,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
-  },
-  "Verstoringen": {
-    "melding": "weg: 503 actieve meldingen, 87 nieuw; spoor: niets nieuws",
-    "status": "ok",
-    "seconden": 70,
-    "tijd": "2026-12-24T11:05:42Z"
-  },
-  "Laadpunten": {
-    "melding": "81040 locaties, 206094 laadpunten (44614 aan het laden); bestand van 2026-12-24T11:05:46Z",
-    "status": "ok",
-    "seconden": 34,
-    "tijd": "2026-12-24T11:05:42Z"
   }
 }
