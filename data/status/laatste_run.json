@@ -5,10 +5,23 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "Energie": {
-    "status": "fout",
-    "tijd": "2026-12-24T21:05:38Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
+  "OV": {
+    "status": "ok",
+    "seconden": 4,
+    "melding": "live: 10282 ritten, 1191 uitgevallen; meldingen: 460 actief, 5 nieuw",
+    "tijd": "2026-12-24T22:05:41Z"
+  },
+  "KvkOpenData": {
+    "melding": "1949269 bv's/nv's verwerkt, waarvan 77965 met status faillissement",
+    "seconden": 19,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "EnergyZero": {
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "seconden": 4,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
   },
   "TenderNed": {
     "melding": "97 nieuwe publicaties",
@@ -22,41 +35,11 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "NS": {
-    "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 371,
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 238 van 238 rijdende treinen, 247 stations, 0 keer drukte hoog"
-  },
-  "Laadpunten": {
-    "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 34,
-    "melding": "81060 locaties, 206135 laadpunten (47710 aan het laden); bestand van 2026-12-24T21:05:41Z"
-  },
-  "OV": {
-    "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 3,
-    "melding": "live: 10888 ritten, 1258 uitgevallen; meldingen: 460 actief, 0 nieuw"
-  },
-  "Verstoringen": {
-    "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 76,
-    "melding": "weg: 382 actieve meldingen, 27 nieuw; spoor: niets nieuws"
-  },
   "Deelmobiliteit": {
     "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 83,
-    "melding": "45 van 52 systemen, 26740 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
-  },
-  "Parkeren": {
-    "status": "ok",
-    "tijd": "2026-12-24T21:05:38Z",
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt"
+    "seconden": 93,
+    "melding": "45 van 52 systemen, 27075 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2026-12-24T22:05:41Z"
   },
   "NzaWachttijden": {
     "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
@@ -64,16 +47,33 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "KvkOpenData": {
-    "melding": "1949269 bv's/nv's verwerkt, waarvan 77965 met status faillissement",
-    "seconden": 19,
+  "Verstoringen": {
     "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
+    "seconden": 67,
+    "melding": "weg: 390 actieve meldingen, 39 nieuw; spoor: niets nieuws",
+    "tijd": "2026-12-24T22:05:41Z"
   },
-  "EnergyZero": {
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "seconden": 4,
+  "Laadpunten": {
     "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
+    "seconden": 33,
+    "melding": "81060 locaties, 206135 laadpunten (47541 aan het laden); bestand van 2026-12-24T22:05:46Z",
+    "tijd": "2026-12-24T22:05:41Z"
+  },
+  "NS": {
+    "status": "ok",
+    "seconden": 360,
+    "melding": "storingen/werkzaamheden: 3 actief, 0 nieuw; drukte: 224 van 224 rijdende treinen, 247 stations, 4 keer drukte hoog",
+    "tijd": "2026-12-24T22:05:41Z"
+  },
+  "Parkeren": {
+    "status": "ok",
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt",
+    "tijd": "2026-12-24T22:05:41Z"
+  },
+  "Energie": {
+    "status": "fout",
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-24T22:05:41Z"
   }
 }
