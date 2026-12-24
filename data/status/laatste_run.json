@@ -1,50 +1,21 @@
 ﻿{
-  "OV": {
-    "seconden": 5,
-    "melding": "live: 11265 ritten, 1126 uitgevallen; meldingen: 435 actief, 5 nieuw",
-    "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
   "KvkOpenData": {
     "tijd": "2026-12-23T05:30:54Z",
     "seconden": 24,
     "melding": "1948168 bv's/nv's verwerkt, waarvan 77964 met status faillissement",
     "status": "ok"
   },
-  "Deelmobiliteit": {
-    "seconden": 106,
-    "melding": "45 van 52 systemen, 28081 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
-  "Parkeren": {
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
-  "Verstoringen": {
-    "seconden": 99,
-    "melding": "weg: 360 actieve meldingen, 8 nieuw; spoor: niets nieuws",
-    "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
-  "Energie": {
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "status": "fout",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
   "Laadpunten": {
-    "seconden": 43,
-    "melding": "82395 locaties, 208999 laadpunten (58054 aan het laden); bestand van 2026-12-24T02:05:47Z",
+    "melding": "82395 locaties, 208999 laadpunten (57986 aan het laden); bestand van 2026-12-24T03:05:45Z",
     "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
+    "seconden": 52,
+    "tijd": "2026-12-24T03:05:40Z"
   },
-  "NzaWachttijden": {
-    "tijd": "2026-12-23T05:30:54Z",
-    "seconden": 12,
-    "melding": "geen nieuwe peildatum na 2026-12-08 (NZa publiceert elke 2 weken)",
-    "status": "ok"
+  "Deelmobiliteit": {
+    "melding": "45 van 52 systemen, 28071 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "status": "ok",
+    "seconden": 107,
+    "tijd": "2026-12-24T03:05:40Z"
   },
   "RDW": {
     "tijd": "2026-12-23T05:30:54Z",
@@ -58,22 +29,51 @@
     "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
     "status": "ok"
   },
+  "NzaWachttijden": {
+    "tijd": "2026-12-23T05:30:54Z",
+    "seconden": 12,
+    "melding": "geen nieuwe peildatum na 2026-12-08 (NZa publiceert elke 2 weken)",
+    "status": "ok"
+  },
+  "NS": {
+    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 9 van 9 rijdende treinen, 24 stations, 0 keer drukte hoog",
+    "status": "ok",
+    "seconden": 22,
+    "tijd": "2026-12-24T03:05:40Z"
+  },
+  "Parkeren": {
+    "melding": "tarieven vandaag al bijgewerkt",
+    "status": "ok",
+    "seconden": 0,
+    "tijd": "2026-12-24T03:05:40Z"
+  },
+  "OV": {
+    "melding": "live: 12466 ritten, 2201 uitgevallen; meldingen: 435 actief, 0 nieuw",
+    "status": "ok",
+    "seconden": 5,
+    "tijd": "2026-12-24T03:05:40Z"
+  },
   "TenderNed": {
     "tijd": "2026-12-23T05:30:54Z",
     "seconden": 277,
     "melding": "231 nieuwe publicaties",
     "status": "ok"
   },
-  "NS": {
-    "seconden": 18,
-    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 7 van 7 rijdende treinen, 22 stations, 0 keer drukte hoog",
-    "status": "ok",
-    "tijd": "2026-12-24T02:05:42Z"
-  },
   "Netcongestie": {
     "tijd": "2026-12-23T05:30:54Z",
     "seconden": 4,
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
     "status": "ok"
+  },
+  "Verstoringen": {
+    "melding": "weg: 359 actieve meldingen, 7 nieuw; spoor: niets nieuws",
+    "status": "ok",
+    "seconden": 120,
+    "tijd": "2026-12-24T03:05:40Z"
+  },
+  "Energie": {
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
+    "status": "fout",
+    "tijd": "2026-12-24T03:05:40Z"
   }
 }
