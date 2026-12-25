@@ -1,7 +1,66 @@
 ﻿{
+  "NzaWachttijden": {
+    "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
+    "seconden": 12,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "EnergyZero": {
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "seconden": 4,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "Energie": {
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
+    "status": "fout"
+  },
+  "Laadpunten": {
+    "seconden": 27,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "76060 locaties, 195799 laadpunten (46388 aan het laden); bestand van 2026-12-25T04:06:02Z",
+    "status": "ok"
+  },
+  "OV": {
+    "seconden": 3,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "live: 9824 ritten, 2190 uitgevallen; meldingen: 450 actief, 1 nieuw",
+    "status": "ok"
+  },
   "KvkOpenData": {
     "melding": "1949269 bv's/nv's verwerkt, waarvan 77965 met status faillissement",
     "seconden": 19,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "NS": {
+    "seconden": 40,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "storingen/werkzaamheden: 3 actief, 0 nieuw; drukte: 22 van 22 rijdende treinen, 85 stations, 0 keer drukte hoog",
+    "status": "ok"
+  },
+  "Parkeren": {
+    "seconden": 0,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "tarieven vandaag al bijgewerkt",
+    "status": "ok"
+  },
+  "TenderNed": {
+    "melding": "97 nieuwe publicaties",
+    "seconden": 106,
+    "status": "ok",
+    "tijd": "2026-12-24T05:31:06Z"
+  },
+  "Deelmobiliteit": {
+    "seconden": 79,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "44 van 52 systemen, 27578 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "status": "ok"
+  },
+  "RDW": {
+    "melding": "23144 personenauto-registraties sinds 2026-12-14 verwerkt",
+    "seconden": 130,
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
@@ -11,69 +70,10 @@
     "status": "ok",
     "tijd": "2026-12-24T05:31:06Z"
   },
-  "Deelmobiliteit": {
-    "seconden": 106,
-    "melding": "45 van 52 systemen, 27644 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
-  },
-  "EnergyZero": {
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "seconden": 4,
-    "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
-  "OV": {
-    "seconden": 4,
-    "melding": "live: 9746 ritten, 2191 uitgevallen; meldingen: 449 actief, 0 nieuw",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
-  },
-  "Energie": {
-    "tijd": "2026-12-25T03:05:48Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "status": "fout"
-  },
-  "NS": {
-    "seconden": 31,
-    "melding": "storingen/werkzaamheden: 3 actief, 0 nieuw; drukte: 15 van 15 rijdende treinen, 52 stations, 0 keer drukte hoog",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
-  },
-  "NzaWachttijden": {
-    "melding": "1 nieuwe peildata (2026-12-22 t/m 2026-12-22), 9656 regels; 1132 vestigingen, 114 codes",
-    "seconden": 12,
-    "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
-  "TenderNed": {
-    "melding": "97 nieuwe publicaties",
-    "seconden": 106,
-    "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
   "Verstoringen": {
-    "seconden": 53,
-    "melding": "weg: 362 actieve meldingen, 7 nieuw; spoor: niets nieuws",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
-  },
-  "Laadpunten": {
-    "seconden": 25,
-    "melding": "76062 locaties, 195803 laadpunten (46394 aan het laden); bestand van 2026-12-25T03:05:52Z",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
-  },
-  "RDW": {
-    "melding": "23144 personenauto-registraties sinds 2026-12-14 verwerkt",
-    "seconden": 130,
-    "status": "ok",
-    "tijd": "2026-12-24T05:31:06Z"
-  },
-  "Parkeren": {
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok",
-    "tijd": "2026-12-25T03:05:48Z"
+    "seconden": 63,
+    "tijd": "2026-12-25T04:05:58Z",
+    "melding": "weg: 357 actieve meldingen, 4 nieuw; spoor: niets nieuws",
+    "status": "ok"
   }
 }
