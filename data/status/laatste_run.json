@@ -5,23 +5,41 @@
     "tijd": "2026-12-25T05:31:01Z",
     "seconden": 23
   },
-  "Deelmobiliteit": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 170,
+  "Verstoringen": {
     "status": "ok",
-    "melding": "45 van 52 systemen, 27296 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+    "seconden": 122,
+    "melding": "weg: 473 actieve meldingen, 85 nieuw; spoor: niets nieuws",
+    "tijd": "2026-12-25T13:05:42Z"
   },
-  "NS": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 403,
+  "Parkeren": {
     "status": "ok",
-    "melding": "storingen/werkzaamheden: 6 actief, 2 nieuw; drukte: 239 van 239 rijdende treinen, 248 stations, 48 keer drukte hoog"
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt",
+    "tijd": "2026-12-25T13:05:42Z"
   },
   "KvkOpenData": {
     "melding": "1950041 bv's/nv's verwerkt, waarvan 78002 met status faillissement",
     "status": "ok",
     "tijd": "2026-12-25T05:31:01Z",
     "seconden": 25
+  },
+  "RDW": {
+    "melding": "24809 personenauto-registraties sinds 2026-12-15 verwerkt",
+    "status": "ok",
+    "tijd": "2026-12-25T05:31:01Z",
+    "seconden": 169
+  },
+  "Deelmobiliteit": {
+    "status": "ok",
+    "seconden": 96,
+    "melding": "45 van 52 systemen, 27100 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2026-12-25T13:05:42Z"
+  },
+  "EnergyZero": {
+    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
+    "status": "ok",
+    "tijd": "2026-12-25T05:31:01Z",
+    "seconden": 5
   },
   "NzaWachttijden": {
     "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
@@ -35,45 +53,27 @@
     "tijd": "2026-12-25T05:31:01Z",
     "seconden": 4
   },
-  "EnergyZero": {
-    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
+  "OV": {
     "status": "ok",
-    "tijd": "2026-12-25T05:31:01Z",
-    "seconden": 5
+    "seconden": 5,
+    "melding": "live: 14610 ritten, 1720 uitgevallen; meldingen: 487 actief, 0 nieuw",
+    "tijd": "2026-12-25T13:05:42Z"
+  },
+  "NS": {
+    "status": "ok",
+    "seconden": 379,
+    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 238 van 238 rijdende treinen, 248 stations, 63 keer drukte hoog",
+    "tijd": "2026-12-25T13:05:42Z"
   },
   "Energie": {
-    "tijd": "2026-12-25T12:05:40Z",
     "status": "fout",
-    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "tijd": "2026-12-25T13:05:42Z"
   },
   "Laadpunten": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 22,
     "status": "ok",
-    "melding": "76046 locaties, 195788 laadpunten (41662 aan het laden); bestand van 2026-12-25T12:05:44Z"
-  },
-  "OV": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 4,
-    "status": "ok",
-    "melding": "live: 15138 ritten, 1790 uitgevallen; meldingen: 501 actief, 19 nieuw"
-  },
-  "RDW": {
-    "melding": "24809 personenauto-registraties sinds 2026-12-15 verwerkt",
-    "status": "ok",
-    "tijd": "2026-12-25T05:31:01Z",
-    "seconden": 169
-  },
-  "Verstoringen": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 45,
-    "status": "ok",
-    "melding": "weg: 434 actieve meldingen, 46 nieuw; spoor: niets nieuws"
-  },
-  "Parkeren": {
-    "tijd": "2026-12-25T12:05:40Z",
-    "seconden": 0,
-    "status": "ok",
-    "melding": "tarieven vandaag al bijgewerkt"
+    "seconden": 50,
+    "melding": "76046 locaties, 195788 laadpunten (41418 aan het laden); bestand van 2026-12-25T13:05:47Z",
+    "tijd": "2026-12-25T13:05:42Z"
   }
 }
