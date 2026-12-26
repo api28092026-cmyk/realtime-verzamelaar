@@ -4626,3 +4626,11 @@
 2026-12-25 23:14:50 [INFO] NS OK in 295 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 176 van 176 rijdende treinen, 245 stations, 0 keer drukte hoog
 2026-12-25 23:14:54 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-23&end=2026-12-26): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
 2026-12-25 23:15:05 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-26 00:06:20 [INFO] Laadpunten OK in 36 s: 75155 locaties, 193381 laadpunten (45213 aan het laden); bestand van 2026-12-26T00:05:49Z; indeling: 30 van 129 exploitanten live (68% van de laadpunten)
+2026-12-26 00:06:24 [INFO] Parkeren OK in 4 s: tarieven: 10100 tariefdelen, 0 nieuw
+2026-12-26 00:07:59 [INFO] Deelmobiliteit OK in 94 s: 45 van 52 systemen, 27888 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-26 00:09:12 [INFO] Verstoringen OK in 74 s: weg: 382 actieve meldingen, 20 nieuw; spoor: niets nieuws
+2026-12-26 00:10:03 [INFO] OV OK in 51 s: dienstregeling: 2407 lijnen, 1446673 geplande ritten in 14 dagen; live: 8072 ritten, 1116 uitgevallen; meldingen: 512 actief, 14 nieuw
+2026-12-26 00:11:23 [INFO] NS OK in 79 s: stations: 788; storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 45 van 45 rijdende treinen, 177 stations, 0 keer drukte hoog
+2026-12-26 00:11:26 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-24&end=2026-12-27): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
+2026-12-26 00:11:36 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
