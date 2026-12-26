@@ -1,50 +1,51 @@
 ﻿{
-  "NzaWachttijden": {
-    "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
-    "status": "ok",
-    "tijd": "2026-12-25T05:31:01Z",
-    "seconden": 0
-  },
-  "Parkeren": {
-    "seconden": 0,
-    "tijd": "2026-12-26T02:05:46Z",
-    "status": "ok",
-    "melding": "tarieven vandaag al bijgewerkt"
-  },
   "Laadpunten": {
-    "seconden": 49,
-    "tijd": "2026-12-26T02:05:46Z",
+    "tijd": "2026-12-26T03:05:41Z",
     "status": "ok",
-    "melding": "75155 locaties, 193381 laadpunten (45924 aan het laden); bestand van 2026-12-26T02:05:51Z"
-  },
-  "Energie": {
-    "tijd": "2026-12-26T02:05:46Z",
-    "status": "fout",
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
-  },
-  "Verstoringen": {
-    "seconden": 127,
-    "tijd": "2026-12-26T02:05:46Z",
-    "status": "ok",
-    "melding": "weg: 369 actieve meldingen, 8 nieuw; spoor: niets nieuws"
+    "melding": "75155 locaties, 193381 laadpunten (45967 aan het laden); bestand van 2026-12-26T03:05:45Z",
+    "seconden": 49
   },
   "NS": {
-    "seconden": 28,
-    "tijd": "2026-12-26T02:05:46Z",
+    "tijd": "2026-12-26T03:05:41Z",
     "status": "ok",
-    "melding": "storingen/werkzaamheden: 6 actief, 1 nieuw; drukte: 12 van 12 rijdende treinen, 46 stations, 0 keer drukte hoog"
+    "melding": "storingen/werkzaamheden: 7 actief, 1 nieuw; drukte: 12 van 12 rijdende treinen, 42 stations, 0 keer drukte hoog",
+    "seconden": 23
+  },
+  "EnergyZero": {
+    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
+    "status": "ok",
+    "tijd": "2026-12-25T05:31:01Z",
+    "seconden": 5
   },
   "OV": {
-    "seconden": 5,
-    "tijd": "2026-12-26T02:05:46Z",
+    "tijd": "2026-12-26T03:05:41Z",
     "status": "ok",
-    "melding": "live: 8619 ritten, 1122 uitgevallen; meldingen: 518 actief, 5 nieuw"
+    "melding": "live: 9470 ritten, 1898 uitgevallen; meldingen: 519 actief, 1 nieuw",
+    "seconden": 4
   },
   "Deelmobiliteit": {
-    "seconden": 107,
-    "tijd": "2026-12-26T02:05:46Z",
+    "tijd": "2026-12-26T03:05:41Z",
     "status": "ok",
-    "melding": "45 van 52 systemen, 27896 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+    "melding": "44 van 52 systemen, 27836 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 81
+  },
+  "Parkeren": {
+    "tijd": "2026-12-26T03:05:41Z",
+    "status": "ok",
+    "melding": "tarieven vandaag al bijgewerkt",
+    "seconden": 0
+  },
+  "KvkOpenData": {
+    "melding": "1950041 bv's/nv's verwerkt, waarvan 78002 met status faillissement",
+    "status": "ok",
+    "tijd": "2026-12-25T05:31:01Z",
+    "seconden": 25
+  },
+  "Verstoringen": {
+    "tijd": "2026-12-26T03:05:41Z",
+    "status": "ok",
+    "melding": "weg: 362 actieve meldingen, 5 nieuw; spoor: niets nieuws",
+    "seconden": 126
   },
   "RDW": {
     "melding": "24809 personenauto-registraties sinds 2026-12-15 verwerkt",
@@ -52,11 +53,10 @@
     "tijd": "2026-12-25T05:31:01Z",
     "seconden": 169
   },
-  "EnergyZero": {
-    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
-    "status": "ok",
-    "tijd": "2026-12-25T05:31:01Z",
-    "seconden": 5
+  "Energie": {
+    "tijd": "2026-12-26T03:05:41Z",
+    "status": "fout",
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
   },
   "TenderNed": {
     "melding": "15 nieuwe publicaties",
@@ -70,10 +70,10 @@
     "tijd": "2026-12-25T05:31:01Z",
     "seconden": 4
   },
-  "KvkOpenData": {
-    "melding": "1950041 bv's/nv's verwerkt, waarvan 78002 met status faillissement",
+  "NzaWachttijden": {
+    "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
     "status": "ok",
     "tijd": "2026-12-25T05:31:01Z",
-    "seconden": 25
+    "seconden": 0
   }
 }
