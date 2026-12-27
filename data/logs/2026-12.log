@@ -4850,3 +4850,11 @@
 2026-12-27 01:09:19 [INFO] NS OK in 23 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 12 van 12 rijdende treinen, 49 stations, 0 keer drukte hoog
 2026-12-27 01:11:20 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-25&end=2026-12-28): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-27 01:13:29 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
+2026-12-27 02:06:05 [INFO] Laadpunten OK in 23 s: 76069 locaties, 195830 laadpunten (45793 aan het laden); bestand van 2026-12-27T02:05:46Z
+2026-12-27 02:06:05 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-27 02:07:39 [INFO] Deelmobiliteit OK in 94 s: 45 van 52 systemen, 27469 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-27 02:08:25 [INFO] Verstoringen OK in 46 s: weg: 371 actieve meldingen, 10 nieuw; spoor: niets nieuws
+2026-12-27 02:08:29 [INFO] OV OK in 4 s: live: 8524 ritten, 766 uitgevallen; meldingen: 514 actief, 0 nieuw
+2026-12-27 02:08:50 [INFO] NS OK in 21 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 10 van 10 rijdende treinen, 31 stations, 0 keer drukte hoog
+2026-12-27 02:10:52 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-25&end=2026-12-28): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-27 02:13:04 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
