@@ -1,9 +1,14 @@
 ﻿{
-  "Deelmobiliteit": {
+  "Energie": {
+    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 270, grensstromen 273, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "status": "fout",
+    "tijd": "2026-12-27T21:05:42Z"
+  },
+  "NS": {
+    "melding": "storingen/werkzaamheden: 7 actief, 0 nieuw; drukte: 226 van 226 rijdende treinen, 246 stations, 4 keer drukte hoog",
+    "seconden": 401,
     "status": "ok",
-    "seconden": 103,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "44 van 52 systemen, 26183 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+    "tijd": "2026-12-27T21:05:42Z"
   },
   "NzaWachttijden": {
     "status": "ok",
@@ -11,46 +16,17 @@
     "seconden": 0,
     "tijd": "2026-12-27T05:30:59Z"
   },
-  "Energie": {
-    "status": "fout",
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "Nord Pool: 192 kwartierprijzen; Energy-Charts: opwek 263, grensstromen 269, day-ahead 384 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
-  },
-  "Verstoringen": {
-    "status": "ok",
-    "seconden": 62,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "weg: 411 actieve meldingen, 43 nieuw; spoor: niets nieuws"
-  },
   "Netcongestie": {
     "status": "ok",
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
     "seconden": 4,
     "tijd": "2026-12-27T05:30:59Z"
   },
-  "NS": {
+  "Verstoringen": {
+    "melding": "weg: 408 actieve meldingen, 40 nieuw; spoor: niets nieuws",
+    "seconden": 77,
     "status": "ok",
-    "seconden": 400,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "storingen/werkzaamheden: 7 actief, 1 nieuw; drukte: 231 van 231 rijdende treinen, 247 stations, 8 keer drukte hoog"
-  },
-  "Laadpunten": {
-    "status": "ok",
-    "seconden": 28,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "76051 locaties, 195784 laadpunten (47238 aan het laden); bestand van 2026-12-27T20:05:59Z"
-  },
-  "Parkeren": {
-    "status": "ok",
-    "seconden": 0,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "tarieven vandaag al bijgewerkt"
-  },
-  "EnergyZero": {
-    "status": "ok",
-    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
-    "seconden": 6,
-    "tijd": "2026-12-27T05:30:59Z"
+    "tijd": "2026-12-27T21:05:42Z"
   },
   "RDW": {
     "status": "ok",
@@ -64,16 +40,40 @@
     "seconden": 56,
     "tijd": "2026-12-27T05:30:59Z"
   },
+  "EnergyZero": {
+    "status": "ok",
+    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
+    "seconden": 6,
+    "tijd": "2026-12-27T05:30:59Z"
+  },
+  "OV": {
+    "melding": "live: 8757 ritten, 973 uitgevallen; meldingen: 514 actief, 0 nieuw",
+    "seconden": 5,
+    "status": "ok",
+    "tijd": "2026-12-27T21:05:42Z"
+  },
+  "Laadpunten": {
+    "melding": "76051 locaties, 195784 laadpunten (47417 aan het laden); bestand van 2026-12-27T21:05:47Z",
+    "seconden": 36,
+    "status": "ok",
+    "tijd": "2026-12-27T21:05:42Z"
+  },
+  "Deelmobiliteit": {
+    "melding": "45 van 52 systemen, 26605 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "seconden": 109,
+    "status": "ok",
+    "tijd": "2026-12-27T21:05:42Z"
+  },
+  "Parkeren": {
+    "melding": "tarieven vandaag al bijgewerkt",
+    "seconden": 0,
+    "status": "ok",
+    "tijd": "2026-12-27T21:05:42Z"
+  },
   "KvkOpenData": {
     "status": "ok",
     "melding": "1951122 bv's/nv's verwerkt, waarvan 78006 met status faillissement",
     "seconden": 32,
     "tijd": "2026-12-27T05:30:59Z"
-  },
-  "OV": {
-    "status": "ok",
-    "seconden": 5,
-    "tijd": "2026-12-27T20:05:53Z",
-    "melding": "live: 9305 ritten, 1024 uitgevallen; meldingen: 521 actief, 7 nieuw"
   }
 }
