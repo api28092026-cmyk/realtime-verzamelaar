@@ -4936,3 +4936,11 @@
 2026-12-27 10:19:47 [WARN] Poging 1 mislukt (https://api.energy-charts.info/cbpf?country=nl&start=2026-12-25&end=2026-12-28): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-27 10:21:54 [WARN] Poging 1 mislukt (https://api.energy-charts.info/price?bzn=NL&start=2026-12-25&end=2026-12-28): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-27 10:22:05 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 228, grensstromen 224, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-27 11:06:29 [INFO] Laadpunten OK in 49 s: 75147 locaties, 193359 laadpunten (40944 aan het laden); bestand van 2026-12-27T11:05:45Z
+2026-12-27 11:06:29 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-27 11:08:16 [INFO] Deelmobiliteit OK in 106 s: 45 van 52 systemen, 26979 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-27 11:10:20 [INFO] Verstoringen OK in 124 s: weg: 459 actieve meldingen, 89 nieuw; spoor: niets nieuws
+2026-12-27 11:10:25 [INFO] OV OK in 5 s: live: 11598 ritten, 1451 uitgevallen; meldingen: 515 actief, 0 nieuw
+2026-12-27 11:17:32 [INFO] NS OK in 427 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 261 van 261 rijdende treinen, 249 stations, 145 keer drukte hoog
+2026-12-27 11:19:35 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-25&end=2026-12-28): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-27 11:19:51 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Energy-Charts: opwek 228, grensstromen 233, day-ahead 288 tijdstippen; Historie compleet; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
