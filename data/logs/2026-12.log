@@ -5392,3 +5392,11 @@
 2026-12-29 20:17:05 [INFO] NS OK in 392 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 242 van 242 rijdende treinen, 246 stations, 16 keer drukte hoog
 2026-12-29 20:19:08 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-27&end=2026-12-30): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-29 20:21:18 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-29 21:06:27 [INFO] Laadpunten OK in 27 s: 76055 locaties, 195821 laadpunten (48641 aan het laden); bestand van 2026-12-29T21:06:03Z
+2026-12-29 21:06:27 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-29 21:07:53 [INFO] Deelmobiliteit OK in 86 s: 44 van 52 systemen, 25832 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-29 21:08:58 [INFO] Verstoringen OK in 65 s: weg: 415 actieve meldingen, 50 nieuw; spoor: niets nieuws
+2026-12-29 21:09:02 [INFO] OV OK in 4 s: live: 13594 ritten, 1292 uitgevallen; meldingen: 582 actief, 0 nieuw
+2026-12-29 21:15:04 [INFO] NS OK in 363 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 230 van 230 rijdende treinen, 247 stations, 7 keer drukte hoog
+2026-12-29 21:17:07 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-27&end=2026-12-30): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-29 21:19:16 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
