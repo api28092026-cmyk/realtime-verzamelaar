@@ -1,27 +1,9 @@
 ﻿{
-  "OV": {
+  "Laadpunten": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 35,
     "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 4,
-    "melding": "live: 16757 ritten, 1428 uitgevallen; meldingen: 586 actief, 3 nieuw"
-  },
-  "Deelmobiliteit": {
-    "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 93,
-    "melding": "45 van 52 systemen, 24932 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
-  },
-  "TenderNed": {
-    "status": "ok",
-    "melding": "43 nieuwe publicaties",
-    "tijd": "2026-12-29T05:31:03Z",
-    "seconden": 57
-  },
-  "Parkeren": {
-    "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt"
+    "melding": "76055 locaties, 195821 laadpunten (47608 aan het laden); bestand van 2026-12-29T19:05:47Z"
   },
   "Netcongestie": {
     "status": "ok",
@@ -29,34 +11,28 @@
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 4
   },
-  "EnergyZero": {
+  "Deelmobiliteit": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 94,
     "status": "ok",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "tijd": "2026-12-29T05:31:03Z",
-    "seconden": 6
+    "melding": "45 van 52 systemen, 25126 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
   },
   "Energie": {
+    "tijd": "2026-12-29T19:05:43Z",
     "status": "fout",
-    "tijd": "2026-12-29T18:05:41Z",
     "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests)."
   },
-  "RDW": {
+  "TenderNed": {
     "status": "ok",
-    "melding": "16189 personenauto-registraties sinds 2026-12-19 verwerkt",
+    "melding": "43 nieuwe publicaties",
     "tijd": "2026-12-29T05:31:03Z",
-    "seconden": 114
+    "seconden": 57
   },
   "NS": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 461,
     "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 488,
-    "melding": "storingen/werkzaamheden: 7 actief, 1 nieuw; drukte: 297 van 297 rijdende treinen, 251 stations, 53 keer drukte hoog"
-  },
-  "Verstoringen": {
-    "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 46,
-    "melding": "weg: 453 actieve meldingen, 76 nieuw; spoor: niets nieuws"
+    "melding": "storingen/werkzaamheden: 7 actief, 1 nieuw; drukte: 281 van 281 rijdende treinen, 248 stations, 20 keer drukte hoog"
   },
   "KvkOpenData": {
     "status": "ok",
@@ -64,16 +40,40 @@
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 32
   },
+  "Parkeren": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 0,
+    "status": "ok",
+    "melding": "tarieven vandaag al bijgewerkt"
+  },
+  "Verstoringen": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 80,
+    "status": "ok",
+    "melding": "weg: 426 actieve meldingen, 59 nieuw; spoor: niets nieuws"
+  },
   "NzaWachttijden": {
     "status": "ok",
     "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 0
   },
-  "Laadpunten": {
+  "RDW": {
     "status": "ok",
-    "tijd": "2026-12-29T18:05:41Z",
-    "seconden": 23,
-    "melding": "76055 locaties, 195821 laadpunten (46948 aan het laden); bestand van 2026-12-29T18:05:45Z"
+    "melding": "16189 personenauto-registraties sinds 2026-12-19 verwerkt",
+    "tijd": "2026-12-29T05:31:03Z",
+    "seconden": 114
+  },
+  "EnergyZero": {
+    "status": "ok",
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "tijd": "2026-12-29T05:31:03Z",
+    "seconden": 6
+  },
+  "OV": {
+    "tijd": "2026-12-29T19:05:43Z",
+    "seconden": 5,
+    "status": "ok",
+    "melding": "live: 15358 ritten, 1392 uitgevallen; meldingen: 588 actief, 4 nieuw"
   }
 }
