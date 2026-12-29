@@ -5279,3 +5279,11 @@
 2026-12-29 06:16:43 [INFO] NS OK in 466 s: storingen/werkzaamheden: 8 actief, 0 nieuw; drukte: 292 van 292 rijdende treinen, 251 stations, 13 keer drukte hoog
 2026-12-29 06:18:46 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-27&end=2026-12-30): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-29 06:20:55 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
+2026-12-29 07:06:26 [INFO] Laadpunten OK in 40 s: 76088 locaties, 195886 laadpunten (43441 aan het laden); bestand van 2026-12-29T07:05:50Z
+2026-12-29 07:06:26 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-29 07:07:56 [INFO] Deelmobiliteit OK in 90 s: 45 van 52 systemen, 26762 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-29 07:09:26 [INFO] Verstoringen OK in 89 s: weg: 446 actieve meldingen, 71 nieuw; spoor: niets nieuws
+2026-12-29 07:09:30 [INFO] OV OK in 4 s: live: 17116 ritten, 1964 uitgevallen; meldingen: 553 actief, 5 nieuw
+2026-12-29 07:17:37 [INFO] NS OK in 487 s: storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 304 van 304 rijdende treinen, 251 stations, 15 keer drukte hoog
+2026-12-29 07:19:39 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-27&end=2026-12-30): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-29 07:21:48 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
