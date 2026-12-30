@@ -5510,3 +5510,11 @@
 2026-12-30 09:17:53 [INFO] NS OK in 518 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 316 van 316 rijdende treinen, 252 stations, 22 keer drukte hoog
 2026-12-30 09:19:55 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-30 09:22:05 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-30 10:06:15 [INFO] Laadpunten OK in 27 s: 76093 locaties, 195892 laadpunten (37492 aan het laden); bestand van 2026-12-30T10:05:51Z
+2026-12-30 10:06:15 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-30 10:07:33 [INFO] Deelmobiliteit OK in 78 s: 44 van 52 systemen, 25952 voertuigen; niet bereikbaar: CKL, cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-30 10:08:36 [INFO] Verstoringen OK in 62 s: weg: 518 actieve meldingen, 124 nieuw; spoor: niets nieuws
+2026-12-30 10:08:40 [INFO] OV OK in 4 s: live: 15671 ritten, 2352 uitgevallen; meldingen: 612 actief, 28 nieuw
+2026-12-30 10:16:47 [INFO] NS OK in 487 s: storingen/werkzaamheden: 6 actief, 1 nieuw; drukte: 309 van 309 rijdende treinen, 249 stations, 43 keer drukte hoog
+2026-12-30 10:16:49 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): Response status code does not indicate success: 503 (Service Unavailable).. Opnieuw over 5 s.
+2026-12-30 10:16:58 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 503 (Service Unavailable).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
