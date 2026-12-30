@@ -5598,3 +5598,11 @@
 2026-12-30 20:15:15 [INFO] NS OK in 380 s: storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 243 van 243 rijdende treinen, 247 stations, 15 keer drukte hoog
 2026-12-30 20:17:18 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-30 20:19:26 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-30 21:06:07 [INFO] Laadpunten OK in 25 s: 75164 locaties, 193406 laadpunten (47492 aan het laden); bestand van 2026-12-30T21:05:46Z
+2026-12-30 21:06:07 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-30 21:07:41 [INFO] Deelmobiliteit OK in 94 s: 45 van 52 systemen, 26178 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-30 21:08:33 [INFO] Verstoringen OK in 52 s: weg: 435 actieve meldingen, 65 nieuw; spoor: niets nieuws
+2026-12-30 21:08:37 [INFO] OV OK in 4 s: live: 13835 ritten, 1911 uitgevallen; meldingen: 616 actief, 6 nieuw
+2026-12-30 21:15:04 [INFO] NS OK in 387 s: storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 233 van 233 rijdende treinen, 248 stations, 9 keer drukte hoog
+2026-12-30 21:15:38 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): Response status code does not indicate success: 504 (Gateway Time-out).. Opnieuw over 5 s.
+2026-12-30 21:16:17 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
