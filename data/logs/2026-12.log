@@ -5614,3 +5614,13 @@
 2026-12-30 22:15:46 [INFO] NS OK in 381 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 216 van 216 rijdende treinen, 247 stations, 6 keer drukte hoog
 2026-12-30 22:16:20 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): Response status code does not indicate success: 504 (Gateway Time-out).. Opnieuw over 5 s.
 2026-12-30 22:17:00 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-30 23:06:35 [INFO] Laadpunten OK in 49 s: 76096 locaties, 195889 laadpunten (48965 aan het laden); bestand van 2026-12-30T23:05:51Z
+2026-12-30 23:06:35 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-30 23:08:23 [INFO] Deelmobiliteit OK in 108 s: 45 van 52 systemen, 26767 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-30 23:10:26 [INFO] Verstoringen OK in 123 s: weg: 398 actieve meldingen, 27 nieuw; spoor: niets nieuws
+2026-12-30 23:10:32 [INFO] OV OK in 6 s: live: 12515 ritten, 1853 uitgevallen; meldingen: 606 actief, 0 nieuw
+2026-12-30 23:10:55 [WARN] NS-drukte poging 1: 184 treinen zonder prognoses (onvolledige respons). Opnieuw over 60 s.
+2026-12-30 23:12:14 [WARN] NS-drukte poging 2: 182 treinen zonder prognoses (onvolledige respons). Opnieuw over 60 s.
+2026-12-30 23:13:32 [ERROR] NS MISLUKT: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: NS gaf na 3 pogingen alleen 180 treinen zonder prognoses (onvolledige respons); niets opgeslagen
+2026-12-30 23:14:07 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): Response status code does not indicate success: 504 (Gateway Time-out).. Opnieuw over 5 s.
+2026-12-30 23:14:47 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
