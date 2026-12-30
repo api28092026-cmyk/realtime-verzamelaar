@@ -1,15 +1,9 @@
 ﻿{
-  "Deelmobiliteit": {
-    "melding": "45 van 52 systemen, 27215 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 94,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
-  },
-  "NS": {
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 13 van 13 rijdende treinen, 41 stations, 0 keer drukte hoog",
-    "seconden": 27,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
+  "Parkeren": {
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt",
+    "status": "ok",
+    "tijd": "2026-12-30T04:05:46Z"
   },
   "EnergyZero": {
     "status": "ok",
@@ -18,28 +12,10 @@
     "seconden": 6
   },
   "OV": {
-    "melding": "live: 12784 ritten, 2245 uitgevallen; meldingen: 578 actief, 3 nieuw",
-    "seconden": 4,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
-  },
-  "Parkeren": {
-    "melding": "tarieven vandaag al bijgewerkt",
-    "seconden": 0,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
-  },
-  "KvkOpenData": {
+    "seconden": 5,
+    "melding": "live: 13103 ritten, 2321 uitgevallen; meldingen: 580 actief, 2 nieuw",
     "status": "ok",
-    "melding": "1952109 bv's/nv's verwerkt, waarvan 78006 met status faillissement",
-    "tijd": "2026-12-29T05:31:03Z",
-    "seconden": 32
-  },
-  "Verstoringen": {
-    "melding": "weg: 364 actieve meldingen, 10 nieuw; spoor: niets nieuws",
-    "seconden": 64,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
+    "tijd": "2026-12-30T04:05:46Z"
   },
   "Netcongestie": {
     "status": "ok",
@@ -47,17 +23,17 @@
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 4
   },
-  "Laadpunten": {
-    "melding": "75182 locaties, 193464 laadpunten (49511 aan het laden); bestand van 2026-12-30T03:05:42Z",
-    "seconden": 29,
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "ok"
-  },
   "RDW": {
     "status": "ok",
     "melding": "16189 personenauto-registraties sinds 2026-12-19 verwerkt",
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 114
+  },
+  "KvkOpenData": {
+    "status": "ok",
+    "melding": "1952109 bv's/nv's verwerkt, waarvan 78006 met status faillissement",
+    "tijd": "2026-12-29T05:31:03Z",
+    "seconden": 32
   },
   "TenderNed": {
     "status": "ok",
@@ -65,15 +41,39 @@
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 57
   },
+  "NS": {
+    "seconden": 53,
+    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 27 van 27 rijdende treinen, 140 stations, 0 keer drukte hoog",
+    "status": "ok",
+    "tijd": "2026-12-30T04:05:46Z"
+  },
+  "Energie": {
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
+    "status": "fout",
+    "tijd": "2026-12-30T04:05:46Z"
+  },
   "NzaWachttijden": {
     "status": "ok",
     "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
     "tijd": "2026-12-29T05:31:03Z",
     "seconden": 0
   },
-  "Energie": {
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "tijd": "2026-12-30T03:05:38Z",
-    "status": "fout"
+  "Deelmobiliteit": {
+    "seconden": 107,
+    "melding": "45 van 52 systemen, 27227 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "status": "ok",
+    "tijd": "2026-12-30T04:05:46Z"
+  },
+  "Verstoringen": {
+    "seconden": 72,
+    "melding": "weg: 366 actieve meldingen, 12 nieuw; spoor: niets nieuws",
+    "status": "ok",
+    "tijd": "2026-12-30T04:05:46Z"
+  },
+  "Laadpunten": {
+    "seconden": 34,
+    "melding": "75182 locaties, 193464 laadpunten (49312 aan het laden); bestand van 2026-12-30T04:05:51Z",
+    "status": "ok",
+    "tijd": "2026-12-30T04:05:46Z"
   }
 }
