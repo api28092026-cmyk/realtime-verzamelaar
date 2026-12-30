@@ -5478,3 +5478,11 @@
 2026-12-30 05:49:07 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
 2026-12-30 05:51:17 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).
 2026-12-30 05:51:17 [INFO] NzaWachttijden OK in 0 s: laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06
+2026-12-30 06:06:21 [INFO] Laadpunten OK in 42 s: 76088 locaties, 195881 laadpunten (47365 aan het laden); bestand van 2026-12-30T06:05:44Z
+2026-12-30 06:06:21 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-30 06:08:06 [INFO] Deelmobiliteit OK in 104 s: 45 van 52 systemen, 27173 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-30 06:09:49 [INFO] Verstoringen OK in 103 s: weg: 424 actieve meldingen, 43 nieuw; spoor: niets nieuws
+2026-12-30 06:09:54 [INFO] OV OK in 5 s: live: 17303 ritten, 2480 uitgevallen; meldingen: 595 actief, 2 nieuw
+2026-12-30 06:18:02 [INFO] NS OK in 488 s: storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 291 van 291 rijdende treinen, 251 stations, 12 keer drukte hoog
+2026-12-30 06:20:05 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-28&end=2026-12-31): The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.. Opnieuw over 5 s.
+2026-12-30 06:22:14 [ERROR] Energie MISLUKT: Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).

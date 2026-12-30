@@ -1,15 +1,27 @@
 ﻿{
-  "Deelmobiliteit": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "45 van 52 systemen, 27228 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+  "Laadpunten": {
+    "tijd": "2026-12-30T06:05:40Z",
     "status": "ok",
-    "seconden": 106
+    "seconden": 42,
+    "melding": "76088 locaties, 195881 laadpunten (47365 aan het laden); bestand van 2026-12-30T06:05:44Z"
   },
-  "OV": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "live: 16673 ritten, 2516 uitgevallen; meldingen: 596 actief, 4 nieuw",
+  "Parkeren": {
+    "tijd": "2026-12-30T06:05:40Z",
     "status": "ok",
-    "seconden": 6
+    "seconden": 0,
+    "melding": "tarieven vandaag al bijgewerkt"
+  },
+  "Verstoringen": {
+    "tijd": "2026-12-30T06:05:40Z",
+    "status": "ok",
+    "seconden": 103,
+    "melding": "weg: 424 actieve meldingen, 43 nieuw; spoor: niets nieuws"
+  },
+  "Deelmobiliteit": {
+    "tijd": "2026-12-30T06:05:40Z",
+    "status": "ok",
+    "seconden": 104,
+    "melding": "45 van 52 systemen, 27173 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
   },
   "Netcongestie": {
     "tijd": "2026-12-30T05:31:01Z",
@@ -17,16 +29,23 @@
     "status": "ok",
     "seconden": 4
   },
-  "Parkeren": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "tarieven vandaag al bijgewerkt",
+  "OV": {
+    "tijd": "2026-12-30T06:05:40Z",
     "status": "ok",
-    "seconden": 0
+    "seconden": 5,
+    "melding": "live: 17303 ritten, 2480 uitgevallen; meldingen: 595 actief, 2 nieuw"
   },
-  "Energie": {
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "status": "fout",
-    "tijd": "2026-12-30T05:31:01Z"
+  "KvkOpenData": {
+    "tijd": "2026-12-30T05:31:01Z",
+    "melding": "1952121 bv's/nv's verwerkt, waarvan 78006 met status faillissement",
+    "status": "ok",
+    "seconden": 32
+  },
+  "RDW": {
+    "tijd": "2026-12-30T05:31:01Z",
+    "melding": "18267 personenauto-registraties sinds 2026-12-20 verwerkt",
+    "status": "ok",
+    "seconden": 129
   },
   "NzaWachttijden": {
     "tijd": "2026-12-30T05:31:01Z",
@@ -40,35 +59,16 @@
     "status": "ok",
     "seconden": 6
   },
-  "RDW": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "18267 personenauto-registraties sinds 2026-12-20 verwerkt",
-    "status": "ok",
-    "seconden": 129
-  },
-  "Laadpunten": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "76088 locaties, 195881 laadpunten (48447 aan het laden); bestand van 2026-12-30T05:34:15Z",
-    "status": "ok",
-    "seconden": 50
+  "Energie": {
+    "tijd": "2026-12-30T06:05:40Z",
+    "status": "fout",
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: The request was canceled due to the configured HttpClient.Timeout of 120 seconds elapsing.; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
   },
   "NS": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 263 van 263 rijdende treinen, 251 stations, 0 keer drukte hoog",
+    "tijd": "2026-12-30T06:05:40Z",
     "status": "ok",
-    "seconden": 440
-  },
-  "Verstoringen": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "weg: 413 actieve meldingen, 34 nieuw; spoor: niets nieuws",
-    "status": "ok",
-    "seconden": 137
-  },
-  "KvkOpenData": {
-    "tijd": "2026-12-30T05:31:01Z",
-    "melding": "1952121 bv's/nv's verwerkt, waarvan 78006 met status faillissement",
-    "status": "ok",
-    "seconden": 32
+    "seconden": 488,
+    "melding": "storingen/werkzaamheden: 6 actief, 0 nieuw; drukte: 291 van 291 rijdende treinen, 251 stations, 12 keer drukte hoog"
   },
   "TenderNed": {
     "tijd": "2026-12-30T05:31:01Z",
