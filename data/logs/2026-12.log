@@ -5794,3 +5794,11 @@
 2026-12-31 18:18:43 [INFO] NS OK in 510 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 304 van 304 rijdende treinen, 251 stations, 30 keer drukte hoog
 2026-12-31 18:19:17 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-29&end=2027-01-01): Response status code does not indicate success: 504 (Gateway Time-out).. Opnieuw over 5 s.
 2026-12-31 18:19:57 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-31 19:06:03 [INFO] Laadpunten OK in 24 s: 75170 locaties, 193414 laadpunten (36285 aan het laden); bestand van 2026-12-31T19:05:42Z
+2026-12-31 19:06:03 [INFO] Parkeren OK in 0 s: tarieven vandaag al bijgewerkt
+2026-12-31 19:07:27 [INFO] Deelmobiliteit OK in 84 s: 45 van 52 systemen, 17860 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle
+2026-12-31 19:08:15 [INFO] Verstoringen OK in 48 s: weg: 405 actieve meldingen, 55 nieuw; spoor: niets nieuws
+2026-12-31 19:08:18 [INFO] OV OK in 3 s: live: 7794 ritten, 1711 uitgevallen; meldingen: 612 actief, 22 nieuw
+2026-12-31 19:13:48 [INFO] NS OK in 330 s: storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 211 van 211 rijdende treinen, 243 stations, 13 keer drukte hoog
+2026-12-31 19:14:21 [WARN] Poging 1 mislukt (https://api.energy-charts.info/public_power?country=nl&start=2026-12-29&end=2027-01-01): Response status code does not indicate success: 504 (Gateway Time-out).. Opnieuw over 5 s.
+2026-12-31 19:15:01 [ERROR] Energie MISLUKT: Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).
