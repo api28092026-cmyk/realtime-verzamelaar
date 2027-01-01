@@ -1,15 +1,27 @@
 ﻿{
-  "Parkeren": {
+  "Laadpunten": {
     "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "tarieven vandaag al bijgewerkt",
-    "seconden": 0
+    "seconden": 29,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "76086 locaties, 195872 laadpunten (33491 aan het laden); bestand van 2027-01-01T02:05:46Z"
   },
-  "NzaWachttijden": {
+  "OV": {
     "status": "ok",
-    "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
-    "tijd": "2026-12-31T05:31:00Z",
-    "seconden": 0
+    "seconden": 4,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "live: 6363 ritten, 2308 uitgevallen; meldingen: 559 actief, 2 nieuw"
+  },
+  "Deelmobiliteit": {
+    "status": "ok",
+    "seconden": 94,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "45 van 52 systemen, 14302 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle"
+  },
+  "NS": {
+    "status": "ok",
+    "seconden": 24,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 12 van 12 rijdende treinen, 32 stations, 2 keer drukte hoog"
   },
   "Netcongestie": {
     "status": "ok",
@@ -17,46 +29,22 @@
     "tijd": "2026-12-31T05:31:00Z",
     "seconden": 4
   },
-  "OV": {
-    "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "live: 6000 ritten, 2291 uitgevallen; meldingen: 567 actief, 3 nieuw",
-    "seconden": 3
-  },
-  "Energie": {
-    "status": "fout",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
-  },
-  "TenderNed": {
-    "status": "ok",
-    "melding": "50 nieuwe publicaties",
-    "tijd": "2026-12-31T05:31:00Z",
-    "seconden": 58
-  },
-  "Laadpunten": {
-    "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "76085 locaties, 195868 laadpunten (32700 aan het laden); bestand van 2027-01-01T01:05:44Z",
-    "seconden": 24
-  },
-  "Deelmobiliteit": {
-    "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "45 van 52 systemen, 14097 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 91
-  },
-  "EnergyZero": {
-    "status": "ok",
-    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
-    "tijd": "2026-12-31T05:31:00Z",
-    "seconden": 6
-  },
   "RDW": {
     "status": "ok",
     "melding": "24708 personenauto-registraties sinds 2026-12-21 verwerkt",
     "tijd": "2026-12-31T05:31:00Z",
     "seconden": 152
+  },
+  "NzaWachttijden": {
+    "status": "ok",
+    "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
+    "tijd": "2026-12-31T05:31:00Z",
+    "seconden": 0
+  },
+  "Energie": {
+    "status": "fout",
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown)."
   },
   "KvkOpenData": {
     "status": "ok",
@@ -64,16 +52,28 @@
     "tijd": "2026-12-31T05:31:00Z",
     "seconden": 27
   },
-  "NS": {
+  "Parkeren": {
     "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "storingen/werkzaamheden: 5 actief, 0 nieuw; drukte: 13 van 13 rijdende treinen, 32 stations, 2 keer drukte hoog",
-    "seconden": 26
+    "seconden": 0,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "tarieven vandaag al bijgewerkt"
+  },
+  "EnergyZero": {
+    "status": "ok",
+    "melding": "196 uurprijzen bijgewerkt; gas: 5 gasdagen",
+    "tijd": "2026-12-31T05:31:00Z",
+    "seconden": 6
   },
   "Verstoringen": {
     "status": "ok",
-    "tijd": "2027-01-01T01:05:40Z",
-    "melding": "weg: 394 actieve meldingen, 51 nieuw; spoor: 2026-12 nog niet gepubliceerd",
-    "seconden": 49
+    "seconden": 62,
+    "tijd": "2027-01-01T02:05:42Z",
+    "melding": "weg: 380 actieve meldingen, 35 nieuw; spoor: 2026-12 nog niet gepubliceerd"
+  },
+  "TenderNed": {
+    "status": "ok",
+    "melding": "50 nieuwe publicaties",
+    "tijd": "2026-12-31T05:31:00Z",
+    "seconden": 58
   }
 }
