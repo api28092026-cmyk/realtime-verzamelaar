@@ -5,23 +5,16 @@
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "OV": {
-    "seconden": 5,
-    "melding": "live: 9093 ritten, 1798 uitgevallen; meldingen: 547 actief, 5 nieuw",
+  "TenderNed": {
+    "seconden": 11,
+    "melding": "5 nieuwe publicaties",
     "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
+    "tijd": "2027-01-01T05:30:57Z"
   },
-  "Parkeren": {
-    "seconden": 0,
-    "melding": "tarieven vandaag al bijgewerkt",
-    "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
-  },
-  "Laadpunten": {
-    "seconden": 34,
-    "melding": "76079 locaties, 195849 laadpunten (37584 aan het laden); bestand van 2027-01-01T12:05:41Z",
-    "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
+  "Energie": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
+    "status": "fout"
   },
   "RDW": {
     "seconden": 200,
@@ -29,16 +22,11 @@
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "Energie": {
-    "melding": "Nord Pool: 192 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 429 (Too Many Requests).",
-    "status": "fout",
-    "tijd": "2027-01-01T12:05:36Z"
-  },
-  "NS": {
-    "seconden": 468,
-    "melding": "storingen/werkzaamheden: 5 actief, 1 nieuw; drukte: 267 van 267 rijdende treinen, 249 stations, 29 keer drukte hoog",
+  "Parkeren": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "tarieven vandaag al bijgewerkt",
     "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
+    "seconden": 0
   },
   "NzaWachttijden": {
     "seconden": 0,
@@ -46,33 +34,45 @@
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "EnergyZero": {
-    "seconden": 6,
-    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
-    "status": "ok",
-    "tijd": "2027-01-01T05:30:57Z"
-  },
-  "Verstoringen": {
-    "seconden": 71,
-    "melding": "weg: 406 actieve meldingen, 64 nieuw; spoor: 2026-12 nog niet gepubliceerd",
-    "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
-  },
-  "TenderNed": {
-    "seconden": 11,
-    "melding": "5 nieuwe publicaties",
-    "status": "ok",
-    "tijd": "2027-01-01T05:30:57Z"
-  },
   "Deelmobiliteit": {
-    "seconden": 126,
-    "melding": "45 van 52 systemen, 20505 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "45 van 52 systemen, 21650 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
     "status": "ok",
-    "tijd": "2027-01-01T12:05:36Z"
+    "seconden": 105
+  },
+  "OV": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "live: 8799 ritten, 1711 uitgevallen; meldingen: 546 actief, 6 nieuw",
+    "status": "ok",
+    "seconden": 6
   },
   "Netcongestie": {
     "seconden": 4,
     "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
+    "status": "ok",
+    "tijd": "2027-01-01T05:30:57Z"
+  },
+  "Verstoringen": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "weg: 421 actieve meldingen, 58 nieuw; spoor: 2026-12 nog niet gepubliceerd",
+    "status": "ok",
+    "seconden": 131
+  },
+  "NS": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 273 van 273 rijdende treinen, 249 stations, 37 keer drukte hoog",
+    "status": "ok",
+    "seconden": 457
+  },
+  "Laadpunten": {
+    "tijd": "2027-01-01T13:05:39Z",
+    "melding": "76079 locaties, 195849 laadpunten (37863 aan het laden); bestand van 2027-01-01T13:05:44Z",
+    "status": "ok",
+    "seconden": 50
+  },
+  "EnergyZero": {
+    "seconden": 6,
+    "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   }
