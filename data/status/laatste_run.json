@@ -1,21 +1,21 @@
 ﻿{
+  "TenderNed": {
+    "seconden": 11,
+    "melding": "5 nieuwe publicaties",
+    "status": "ok",
+    "tijd": "2027-01-01T05:30:57Z"
+  },
+  "Parkeren": {
+    "seconden": 0,
+    "status": "ok",
+    "melding": "tarieven vandaag al bijgewerkt",
+    "tijd": "2027-01-02T02:05:37Z"
+  },
   "NzaWachttijden": {
     "seconden": 0,
     "melding": "laatste peildatum 2026-12-22; volgende update niet voor 2027-01-06",
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
-  },
-  "Laadpunten": {
-    "melding": "76093 locaties, 195884 laadpunten (44993 aan het laden); bestand van 2027-01-02T01:05:44Z",
-    "seconden": 35,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
-  },
-  "Verstoringen": {
-    "melding": "weg: 355 actieve meldingen, 13 nieuw; spoor: 2026-12 nog niet gepubliceerd",
-    "seconden": 80,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
   },
   "KvkOpenData": {
     "seconden": 32,
@@ -23,22 +23,28 @@
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
+  "NS": {
+    "seconden": 19,
+    "status": "ok",
+    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 8 van 8 rijdende treinen, 31 stations, 0 keer drukte hoog",
+    "tijd": "2027-01-02T02:05:37Z"
+  },
+  "Deelmobiliteit": {
+    "seconden": 94,
+    "status": "ok",
+    "melding": "45 van 52 systemen, 25603 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
+    "tijd": "2027-01-02T02:05:37Z"
+  },
   "EnergyZero": {
     "seconden": 6,
     "melding": "215 uurprijzen bijgewerkt; gas: 6 gasdagen",
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "Netcongestie": {
-    "seconden": 4,
-    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
-    "status": "ok",
-    "tijd": "2027-01-01T05:30:57Z"
-  },
   "Energie": {
+    "status": "fout",
     "melding": "Nord Pool: 96 kwartierprijzen; Historie compleet; Charts mislukt: Response status code does not indicate success: 504 (Gateway Time-out).; TenneT mislukt: Response status code does not indicate success: 422 (Unknown).",
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "fout"
+    "tijd": "2027-01-02T02:05:37Z"
   },
   "RDW": {
     "seconden": 200,
@@ -46,34 +52,28 @@
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "Parkeren": {
-    "melding": "tarieven vandaag al bijgewerkt",
-    "seconden": 0,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
+  "OV": {
+    "seconden": 4,
+    "status": "ok",
+    "melding": "live: 6203 ritten, 1023 uitgevallen; meldingen: 534 actief, 3 nieuw",
+    "tijd": "2027-01-02T02:05:37Z"
   },
-  "TenderNed": {
-    "seconden": 11,
-    "melding": "5 nieuwe publicaties",
+  "Netcongestie": {
+    "seconden": 4,
+    "melding": "Capaciteitskaart_elektriciteitsnet_v2_afname ongewijzigd; Capaciteitskaart_elektriciteitsnet_v2_teruglevering ongewijzigd; Capaciteitskaart_Tennet_afname ongewijzigd; Capaciteitskaart_Tennet_teruglevering ongewijzigd",
     "status": "ok",
     "tijd": "2027-01-01T05:30:57Z"
   },
-  "OV": {
-    "melding": "live: 5623 ritten, 1024 uitgevallen; meldingen: 533 actief, 0 nieuw",
-    "seconden": 4,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
+  "Verstoringen": {
+    "seconden": 67,
+    "status": "ok",
+    "melding": "weg: 345 actieve meldingen, 4 nieuw; spoor: 2026-12 nog niet gepubliceerd",
+    "tijd": "2027-01-02T02:05:37Z"
   },
-  "NS": {
-    "melding": "storingen/werkzaamheden: 4 actief, 0 nieuw; drukte: 9 van 9 rijdende treinen, 31 stations, 0 keer drukte hoog",
-    "seconden": 21,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
-  },
-  "Deelmobiliteit": {
-    "melding": "45 van 52 systemen, 25573 voertuigen; niet bereikbaar: cooltra_arnhem, cooltra_breda, cooltra_den_bosch, cooltra_enschede, cooltra_groningen, cooltra_tilburg, cooltra_zwolle",
-    "seconden": 94,
-    "tijd": "2027-01-02T01:05:39Z",
-    "status": "ok"
+  "Laadpunten": {
+    "seconden": 30,
+    "status": "ok",
+    "melding": "76093 locaties, 195884 laadpunten (45147 aan het laden); bestand van 2027-01-02T02:05:41Z",
+    "tijd": "2027-01-02T02:05:37Z"
   }
 }
